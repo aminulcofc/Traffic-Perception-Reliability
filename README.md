@@ -184,7 +184,11 @@ Complete detector-level and tracking-level replay requires additional artifacts 
 
 This repository accompanies an unpublished research manuscript.
 
-Formal citation metadata and repository licensing will be maintained separately. No repository-wide open-source license is currently assigned.
+Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff).
+
+See [Licensing status](docs/LICENSING.md) and [Third-party notices](docs/THIRD_PARTY_NOTICES.md) for the current release conditions.
+
+No new repository-wide license grant has been made.
 
 Third-party software and datasets remain subject to their respective licenses and access conditions.
 

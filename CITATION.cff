@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this research software or its supporting numerical evidence, please cite this repository."
+title: "Traffic Perception Reliability"
+type: software
+authors:
+  - given-names: Aminul
+    family-names: Islam
+    affiliation: "Nanjing University of Aeronautics and Astronautics"
+  - given-names: Atia Farzana
+    family-names: Chowdury
+    affiliation: "Nanjing University of Aeronautics and Astronautics"
+  - given-names: Zhe
+    family-names: Chen
+    affiliation: "Nanjing University of Aeronautics and Astronautics"
+repository-code: "https://github.com/aminulcofc/Traffic-Perception-Reliability"
+url: "https://github.com/aminulcofc/Traffic-Perception-Reliability"
+abstract: >
+  Research implementation and supporting numerical evidence
+  for a controlled empirical investigation of infrastructure-based
+  traffic perception under domain shift, integrating object detection,
+  multi-object tracking, visible-vehicle counting, statistical
+  comparisons, and computational performance assessment.
+keywords:
+  - traffic perception
+  - intelligent transportation systems
+  - domain shift
+  - object detection
+  - multi-object tracking
+  - vehicle counting
+  - measurement reliability
+  - reproducible research

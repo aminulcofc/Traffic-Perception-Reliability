@@ -1,0 +1,17 @@
+﻿mode: val
+
+model: C:/Users/aminu/traffic-ctta-thesis/experiments/milestone_3A_ctta/development/EXP-017_YOLO11s_D4_ReliabilityUncertainty_cv3/EXP-017_ReliabilityUncertainty_cv3_fp32.pt
+data: configs/bdd100k_D4_ClearNight.yaml
+
+imgsz: 640
+batch: 8
+device: 0
+workers: 2
+
+split: val
+plots: true
+save_json: false
+
+project: C:/Users/aminu/traffic-ctta-thesis/experiments/milestone_3A_ctta/development
+name: EXP-018_YOLO11s_D4_ReliabilityUncertainty_cv3_Eval
+exist_ok: false

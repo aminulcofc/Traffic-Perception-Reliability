@@ -1,0 +1,9 @@
+{
+  "status": "TRSR_05_ROI_CACHE_COMPLETE",
+  "frames_processed": 54864,
+  "frames_count_parity": 53519,
+  "feature_sha256": "759c5bdc9ad59f7f916fa73648f80ec990a9f28694ee98f8d48e40d0b07162cc",
+  "region_sha256": "7f908d99abe4d529b8ae0aafcb324f10b612f43071c38b05ae314abef02e5ffa",
+  "detector_inference_rerun": false,
+  "independent_test_access": false
+}

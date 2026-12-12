@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+reproduced_results/
+*.pt
+*.pth
+*.jsonl
+*.npz
+*.zip
+
+# Private and generated files
+.env
+.env.*
+*.pem
+*.key
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.jsonl
+*.joblib
+*.zip
+__pycache__/
+reproduced_results*/

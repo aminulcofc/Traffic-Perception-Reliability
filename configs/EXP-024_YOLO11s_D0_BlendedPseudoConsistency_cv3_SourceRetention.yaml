@@ -1,0 +1,17 @@
+mode: val
+
+model: C:/Users/aminu/traffic-ctta-thesis/experiments/milestone_3A_ctta/development/EXP-022_YOLO11s_D4_BlendedPseudoConsistency_cv3/EXP-022_BlendedPseudoConsistency_cv3_fp32.pt
+data: configs/bdd100k_D0_ClearDay.yaml
+
+imgsz: 640
+batch: 8
+device: 0
+workers: 2
+
+split: val
+plots: true
+save_json: false
+
+project: C:/Users/aminu/traffic-ctta-thesis/experiments/milestone_3A_ctta/development
+name: EXP-024_YOLO11s_D0_BlendedPseudoConsistency_cv3_SourceRetention
+exist_ok: false

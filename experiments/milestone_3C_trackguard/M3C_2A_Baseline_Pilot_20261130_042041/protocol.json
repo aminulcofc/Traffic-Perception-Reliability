@@ -1,0 +1,60 @@
+{
+  "status": "FROZEN_BEFORE_PILOT",
+  "stage": "M3C-2A",
+  "sequences": [
+    "MVI_20034",
+    "MVI_20065",
+    "MVI_39931",
+    "MVI_40131",
+    "MVI_40152"
+  ],
+  "selection_seed": 42,
+  "population": "full chronological frames of five Discovery-40 sequences",
+  "split_sha256": "32fe324df942a2e12127bf6836c846fa5036a3660387406845e69e10c32d3b21",
+  "runner_sha256": "1a288054571f0b853e9685c59f8561bf45b5818f45ced44161adfa61d3ffcfd2",
+  "dependency_sha256": {
+    "src/ua_detrac/annotations.py": "34736f226f3187b5b8b8045a51ba87afeceffcd75e71476a1caf234ab3b8351e",
+    "src/ua_detrac/evaluator.py": "f5d6ea335e0e6ad2656736484b1307a9db6b56513b42ce1bcb09d1407ac6c57f",
+    "src/ua_detrac/geometry.py": "95cb1572bf4c0e6e8f957cf38e3a2d250501be1671a80ed5af63b3a8c0e95f33",
+    "src/ua_detrac/inference.py": "9235899025ebabe2bcac326d67fe4ffd3638b3295257ce0902930bd5c432bbbd",
+    "src/ua_detrac/metrics.py": "2844ba86e0878e4c4a9a5511fd28724f3e5264ab5bc6f13f2288e155ca0f062b",
+    "src/ua_detrac/provenance.py": "2f9121380254c303fbf5de9eef8ec925e8dd18f187b557128eeafd7e38bbf017",
+    "src/ua_detrac/taxonomy.py": "f0642659a3970b547716214e2642a88158356141e7f9c3a14c8b39de4c6984ec",
+    "scripts/run_exp035/tracking_adapter.py": "a42392f2b5f9217de61c221aa5af760b9373a63103f2d156195c72e83976f3db",
+    "scripts/run_exp036/unfused_inference.py": "66bf0c7f6bfec1d9a81a87d5458dca038635b9f120b0c25ab5af2ad271e77a3e",
+    "src/trackguard_tta/native_assignment.py": "cbb3abad3d6bb48bca92e1524a432a9fa80e4cbb93afaee0e300aa2643a1e4ca",
+    "src/trackguard_tta/supervision_states.py": "b7df3b70d7f624fc17c7aa7b7324cc771abe88a3a29a18002058ca03132bb268",
+    "src/trackguard_tta/trajectory_evidence.py": "b56b90dcb7f86a6a8a756b05886eb8c9e584339ca3f731cb955db0ca5a6a8b46",
+    "scripts/m3c/run_bounded_diagnostic.py": "d644bf68ce09b02a9b47b53d5264c16264d28faba1ef14744e1a9b394275fbbc"
+  },
+  "provenance": {
+    "checkpoint_sha256": "D870EB51EFB7815FE73F4169924134CCE5AF12BD5714F605AF519C01DD28BA4A",
+    "ultralytics_version": "8.4.131"
+  },
+  "pseudo_confidence": 0.25,
+  "uncertainty_confidence_interval": "[0.10,0.25)",
+  "nms_confidence": 0.001,
+  "nms_iou": 0.7,
+  "max_det": 1000,
+  "matching_iou": 0.5,
+  "trajectory_max_age": 3,
+  "buffer_frames": 8,
+  "strategies": [
+    "uncertainty",
+    "stationary",
+    "linear"
+  ],
+  "native_baseline": "shared unmasked pseudo assignment",
+  "reference": "car/bus only; offline; ignore filtering as in engineering runner",
+  "precision_definition": "matched eligible candidates / all eligible candidates; includes already detected references",
+  "missed_candidate_precision_definition": "recovered missed references / all eligible candidates",
+  "gates": {
+    "recovery": 0.1,
+    "precision": 0.8,
+    "protection": 0.25,
+    "background_suppression": 0.05
+  },
+  "optimizer_steps": 0,
+  "torch_version": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+}

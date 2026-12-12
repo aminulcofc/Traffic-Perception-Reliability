@@ -1,0 +1,50 @@
+{
+  "aggregate_inference_fps": 57.3053393097635,
+  "checkpoint_sha256": "D870EB51EFB7815FE73F4169924134CCE5AF12BD5714F605AF519C01DD28BA4A",
+  "chronological_image_frames": 83791,
+  "d043_policy_module_sha256": "1619B107F2971CCDF6C86C20B7E75B18AE874E4295060EDCFA79CBB7D010DD1F",
+  "d043_protocol_sha256": "C749856FF072FAF93D75E6CAAAF7ED29095F7BCF09B88A4635FF18207295E78E",
+  "decision_log_sha256": "84A8D35954A847AD8A94ECFB6E3F8FB1E6BF2C094F46CB7888AE62D2B58F58CF",
+  "degenerate_postclip_count_all_frames": 17756,
+  "evaluated_xml_present_frames": 82085,
+  "experiment_id": "EXP-034_YOLO11s_UADETRAC_Train_SourceOnly_Sequential",
+  "frames_with_predictions": 82085,
+  "held_out_test_accessed": false,
+  "metrics": {
+    "evaluated_class_ids": [
+      0,
+      1
+    ],
+    "map50": 0.5857290071836214,
+    "map50_95": 0.34756498321822915,
+    "map70": 0.47648820008782644,
+    "map75": 0.3810287198683741,
+    "per_class": {
+      "bus": {
+        "ap50": 0.4799477069304865,
+        "ap70": 0.39404043745887696,
+        "ap75": 0.337356153536416,
+        "map50_95": 0.29835757994663376
+      },
+      "car": {
+        "ap50": 0.6915103074367565,
+        "ap70": 0.5589359627167759,
+        "ap75": 0.4247012862003322,
+        "map50_95": 0.3967723864898245
+      }
+    }
+  },
+  "positive_area_prediction_count_all_frames": 16099535,
+  "primary_gt_count": 537504,
+  "protocol_sha256": "F54462D6DFF55E356958FDEA224F3CDBA9775CFCB6197179B965D3E32450D080",
+  "raw_primary_prediction_count_all_frames": 16117291,
+  "retained_predictions": 8054292,
+  "run_completed_utc": "2026-09-26T15:54:05.505852+00:00",
+  "sequence_count": 60,
+  "split": "UA-DETRAC Train only",
+  "status": "COMPLETE",
+  "suppressed_predictions": 7719841,
+  "total_inference_seconds": 1462.1848680987387,
+  "total_runner_wall_seconds": 1114.6973335000002,
+  "xml_omitted_frames_processed": 1706
+}

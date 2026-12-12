@@ -1,0 +1,139 @@
+{
+  "stage": "TRSR04 exploratory",
+  "input_hashes": [
+    "454b2f6ab23d1761556ec5d431d263f67a416c9747d16537c703dceb1cbe311a",
+    "b23ae432dcd6bea3ed6ec591e91d5516505143923073ae14a17a747fd2844ec7",
+    "7a77919cabaaa3c51c51e64e1e23284b8efe413136d36ff7efacbf7f0f158bf5"
+  ],
+  "runner_hash": "f8a5b3bf6de8225320376bda3e601c0cd17f7832b315ac054e7e0068ecf2470e",
+  "features": [
+    "count",
+    "car_count",
+    "bus_count",
+    "low_conf_count",
+    "mean_conf",
+    "min_conf",
+    "q25_conf",
+    "median_area",
+    "small_fraction",
+    "brightness",
+    "contrast",
+    "blur",
+    "count_change",
+    "frame_difference"
+  ],
+  "splits": [
+    {
+      "fold": 0,
+      "fit": [
+        "397",
+        "398",
+        "399",
+        "402",
+        "407",
+        "408",
+        "410",
+        "635"
+      ],
+      "calibration": [
+        "200",
+        "409"
+      ],
+      "test": [
+        "401"
+      ]
+    },
+    {
+      "fold": 1,
+      "fit": [
+        "200",
+        "397",
+        "398",
+        "399",
+        "409",
+        "410",
+        "635"
+      ],
+      "calibration": [
+        "401",
+        "407"
+      ],
+      "test": [
+        "402",
+        "408"
+      ]
+    },
+    {
+      "fold": 2,
+      "fit": [
+        "401",
+        "402",
+        "407",
+        "409",
+        "410",
+        "635"
+      ],
+      "calibration": [
+        "398",
+        "408"
+      ],
+      "test": [
+        "200",
+        "397",
+        "399"
+      ]
+    },
+    {
+      "fold": 3,
+      "fit": [
+        "200",
+        "397",
+        "398",
+        "399",
+        "401",
+        "407",
+        "409"
+      ],
+      "calibration": [
+        "402",
+        "408"
+      ],
+      "test": [
+        "410",
+        "635"
+      ]
+    },
+    {
+      "fold": 4,
+      "fit": [
+        "200",
+        "397",
+        "399",
+        "402",
+        "408",
+        "410"
+      ],
+      "calibration": [
+        "401",
+        "635"
+      ],
+      "test": [
+        "398",
+        "407",
+        "409"
+      ]
+    }
+  ],
+  "grouping": "first three digits, unverified camera proxy",
+  "budgets": [
+    10,
+    20,
+    30
+  ],
+  "primary": "ridge at 20%",
+  "models": "Ridge alpha 10; HGB 100 iterations 15 leaves min leaf 40 L2 1 seed42",
+  "threshold": "calibration quantile; utility minimum zero",
+  "random": "retrospective exact expected uniform rate-matched control",
+  "fallback": "parallel exploratory residual count regression, no independent validation",
+  "sklearn": "1.8.0"
+}

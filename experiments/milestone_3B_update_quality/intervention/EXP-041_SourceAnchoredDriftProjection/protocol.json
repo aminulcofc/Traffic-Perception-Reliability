@@ -1,0 +1,116 @@
+{
+  "experiment_id": "EXP-041",
+  "experiment_name": "SourceAnchoredDriftProjection",
+  "stage": "M3B causal intervention",
+  "scientific_question": "Does suppressing only the optimizer-step component that moves the adaptive detector further away from its source parameter state improve continual traffic perception?",
+  "mechanistic_basis": {
+    "discovery_result": "Greater source-relative trainable-parameter drift was associated with worse adaptive-minus-source perception quality across discovery sequences.",
+    "median_sequence_spearman_rho": -0.06719825319050723,
+    "bootstrap_95_ci": [
+      -0.11507491333933936,
+      -0.012140078711670532
+    ],
+    "negative_fraction": 0.6944444444444444,
+    "one_sided_wilcoxon_p": 0.00522884818201419
+  },
+  "baseline": "Frozen EXP-040 / EXP-037 causal reliability+temporal CTTA execution graph.",
+  "unchanged_components": [
+    "EXP-001 unfused source detector",
+    "sequence reset policy",
+    "YOLO11s detector",
+    "cv3-only trainable parameter set",
+    "Adam optimizer and learning rate",
+    "reliability threshold",
+    "M2 objective",
+    "strict t-1 temporal objective",
+    "existing M2-temporal gradient conflict projection",
+    "existing temporal norm bound",
+    "ByteTrack configuration",
+    "D043 filtering",
+    "EMA coefficient",
+    "prediction-before-adaptation causal order",
+    "no same-frame reprediction"
+  ],
+  "new_intervention": {
+    "name": "source_relative_outward_component_projection",
+    "location": "Immediately after the frozen Adam optimizer proposal and before EMA teacher update.",
+    "source_anchor": "Sequence-initial trainable student parameters loaded from EXP-001.",
+    "definitions": {
+      "source_displacement": "d_t = theta_t - theta_0",
+      "adam_proposed_step": "u_t = theta_t_proposed - theta_t",
+      "outward_condition": "dot(u_t, d_t) > 0",
+      "controlled_step": "u_ctrl = u_t - (dot(u_t,d_t)/||d_t||^2)*d_t when outward; otherwise u_ctrl=u_t",
+      "controlled_parameters": "theta_{t+1} = theta_t + u_ctrl"
+    },
+    "zero_drift_behavior": "If ||d_t||^2 is numerically zero, do not project; the optimizer update is retained unchanged.",
+    "purpose": "Remove only first-order outward motion relative to the source state while preserving inward and tangential adaptation components.",
+    "uses_target_labels": false,
+    "uses_future_frames": false,
+    "uses_quality_metric_online": false,
+    "learned_threshold": false,
+    "tuned_strength_coefficient": false,
+    "parameter_reset": false,
+    "random_restoration": false,
+    "frame_update_skipping": false
+  },
+  "evaluation_split": "frozen M3B validation sequences only",
+  "validation_sequences": [
+    "MVI_20012",
+    "MVI_20032",
+    "MVI_20033",
+    "MVI_20062",
+    "MVI_20063",
+    "MVI_39781",
+    "MVI_39861",
+    "MVI_40171",
+    "MVI_40172",
+    "MVI_40212",
+    "MVI_40241",
+    "MVI_40751",
+    "MVI_40752",
+    "MVI_40962",
+    "MVI_40981",
+    "MVI_40991",
+    "MVI_63521",
+    "MVI_63544",
+    "MVI_63553",
+    "MVI_63561"
+  ],
+  "validation_sequence_count": 20,
+  "discovery_sequences_rerun": false,
+  "ua_detrac_test_access": false,
+  "adaptation_target_labels_used": false,
+  "primary_task_endpoint": "validation pooled detection mAP50-95",
+  "secondary_task_endpoints": [
+    "mAP50",
+    "HOTA",
+    "MOTA",
+    "IDF1"
+  ],
+  "mechanism_endpoints": [
+    "source-relative trainable-parameter L2 drift",
+    "fraction of optimizer steps where outward projection is activated",
+    "magnitude of removed outward optimizer displacement"
+  ],
+  "efficiency_endpoints": [
+    "runtime",
+    "FPS",
+    "projection overhead"
+  ],
+  "success_gate": {
+    "criterion_1": "EXP-041 pooled validation mAP50-95 > frozen EXP-040 baseline.",
+    "criterion_2": "Median per-sequence mAP50-95 difference EXP-041 - EXP-040 > 0.",
+    "criterion_3": "Median source-relative parameter drift is lower under EXP-041 than under the corresponding frozen EXP-040 trajectory.",
+    "criterion_4": "Validation HOTA is not lower than the frozen EXP-040 validation HOTA.",
+    "decision_rule": "All four criteria must pass before promoting the intervention to the full Train replication / broader publication evaluation stage."
+  },
+  "failure_rule": "If EXP-041 fails the frozen gate, do not tune a drift threshold, projection strength, restoration probability, or validation-specific coefficient.",
+  "publication_positioning": "This experiment tests deterministic state-conditioned source-relative optimizer geometry in sequential video CTTA detection. It must not be described generically as the first restoration or first orthogonal-projection CTTA method.",
+  "input_hashes": {
+    "state_drift_discovery_summary": "4819899B8C4E0FB5A27C3B587E5AB5A45E6C660FEA75E4681608A3E00ED2ACD7",
+    "state_drift_protocol": "E24F3993D12D2272D641FBE93D3EF4B34155B496FDD7997CAEE27807834B8B5D",
+    "single_update_branch_closure": "AF9A49CB0F7874CEDD734F6E1D99897AAB4708097032BB40678F42CF11EA28B0",
+    "sequence_split": "32FE324DF942A2E12127BF6836C846FA5036A3660387406845E69E10C32D3B21",
+    "exp040_runner": "185FCFB90EB69F66CC05596886A3A12125EF4E7F9E4C94A0561214E438DD0DFD"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "stage": "TRSR-01",
+  "population": "five exposed Discovery sequences",
+  "sequences": [
+    "MVI_20034",
+    "MVI_20065",
+    "MVI_39931",
+    "MVI_40131",
+    "MVI_40152"
+  ],
+  "low": 640,
+  "high": 960,
+  "count_confidence": 0.25,
+  "nms_confidence": 0.001,
+  "nms_iou": 0.7,
+  "max_det": 1000,
+  "budgets": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "oracle": "positive count-error reduction, at most floor(q * annotated frames) globally; offline only",
+  "gate_at_20pct_relative_mae_reduction": 0.1,
+  "reference": "car/bus XML-present frames; frozen evaluator ignore suppression >=50%; detection counts not active tracks",
+  "runtime": "synchronized preprocessing + forward + NMS + transfer + coordinate mapping; paired alternating order, excludes decode, feature extraction, tracking, scoring",
+  "source": {
+    "checkpoint_sha256": "D870EB51EFB7815FE73F4169924134CCE5AF12BD5714F605AF519C01DD28BA4A",
+    "ultralytics_version": "8.4.131"
+  },
+  "dependencies": {
+    "scripts/run_exp036/unfused_inference.py": "66bf0c7f6bfec1d9a81a87d5458dca038635b9f120b0c25ab5af2ad271e77a3e",
+    "src/ua_detrac/inference.py": "9235899025ebabe2bcac326d67fe4ffd3638b3295257ce0902930bd5c432bbbd",
+    "src/ua_detrac/annotations.py": "34736f226f3187b5b8b8045a51ba87afeceffcd75e71476a1caf234ab3b8351e",
+    "src/ua_detrac/evaluator.py": "f5d6ea335e0e6ad2656736484b1307a9db6b56513b42ce1bcb09d1407ac6c57f",
+    "src/ua_detrac/metrics.py": "2844ba86e0878e4c4a9a5511fd28724f3e5264ab5bc6f13f2288e155ca0f062b",
+    "src/ua_detrac/geometry.py": "95cb1572bf4c0e6e8f957cf38e3a2d250501be1671a80ed5af63b3a8c0e95f33",
+    "src/ua_detrac/taxonomy.py": "f0642659a3970b547716214e2642a88158356141e7f9c3a14c8b39de4c6984ec"
+  },
+  "runner_sha256": "584060f8247bc5155b0512dee9cc5388ef6497f5940586d6570ab7d496601cbf",
+  "split_sha256": "32fe324df942a2e12127bf6836c846fa5036a3660387406845e69e10c32d3b21",
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "optimizer_steps": 0
+}

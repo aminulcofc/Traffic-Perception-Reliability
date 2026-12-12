@@ -1,0 +1,50 @@
+{
+  "status": "M3B_CF_PILOT_COMPLETE",
+  "sequence": "MVI_20011",
+  "chronological_frames": 664,
+  "replay_verified_frames": 664,
+  "replay_exact_decision_match": true,
+  "sample_count": 5,
+  "selected_frames": [
+    206,
+    208,
+    289,
+    386,
+    607
+  ],
+  "completed_samples": [
+    {
+      "frame_t": 206,
+      "frame_next": 207,
+      "artifact": "C:\\Users\\aminu\\traffic-ctta-thesis\\experiments\\milestone_3B_update_quality\\counterfactual\\M3B-CF-PILOT-v1\\MVI_20011_t00206_next00207.npz"
+    },
+    {
+      "frame_t": 208,
+      "frame_next": 209,
+      "artifact": "C:\\Users\\aminu\\traffic-ctta-thesis\\experiments\\milestone_3B_update_quality\\counterfactual\\M3B-CF-PILOT-v1\\MVI_20011_t00208_next00209.npz"
+    },
+    {
+      "frame_t": 289,
+      "frame_next": 290,
+      "artifact": "C:\\Users\\aminu\\traffic-ctta-thesis\\experiments\\milestone_3B_update_quality\\counterfactual\\M3B-CF-PILOT-v1\\MVI_20011_t00289_next00290.npz"
+    },
+    {
+      "frame_t": 386,
+      "frame_next": 387,
+      "artifact": "C:\\Users\\aminu\\traffic-ctta-thesis\\experiments\\milestone_3B_update_quality\\counterfactual\\M3B-CF-PILOT-v1\\MVI_20011_t00386_next00387.npz"
+    },
+    {
+      "frame_t": 607,
+      "frame_next": 608,
+      "artifact": "C:\\Users\\aminu\\traffic-ctta-thesis\\experiments\\milestone_3B_update_quality\\counterfactual\\M3B-CF-PILOT-v1\\MVI_20011_t00607_next00608.npz"
+    }
+  ],
+  "elapsed_seconds": 109.87526040000375,
+  "target_labels_used": false,
+  "held_out_test_access": false,
+  "hashes": {
+    "protocol": "6820C70288A953211249A5FD22FF67D902A019A999E333BCE20E88DCD807E35B",
+    "exp040_runner": "185FCFB90EB69F66CC05596886A3A12125EF4E7F9E4C94A0561214E438DD0DFD",
+    "frozen_diagnostic": "ED6349A5776D5E4333BDF48D58F16E50C36C3EE96E6D6EB7F8F3FC5BD71AB8E2"
+  }
+}

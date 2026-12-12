@@ -1,0 +1,76 @@
+{
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 42
+  },
+  "dataset": "UA-DETRAC Train frozen 20-sequence validation subset",
+  "ground_truth_unit": "Number of UA-DETRAC XML targets labelled car or bus in each XML-present frame.",
+  "held_out_test_access": false,
+  "ignored_region_policy": {
+    "applies_to": "predicted tracked boxes",
+    "criterion": "intersection_over_prediction_area > 0.5",
+    "selected_before_scoring": true,
+    "threshold": 0.5
+  },
+  "inferential_unit": "sequence",
+  "interpretation_rule": {
+    "directional_improvement": "pooled MAE and median sequence-level MAE improve but the 95% bootstrap CI includes zero",
+    "lower_mae_is_better": true,
+    "no_supported_improvement": "the pooled and sequence-level evidence does not both favor the adaptive method",
+    "strong_downstream_improvement": "pooled MAE is lower, median sequence-level MAE difference is below zero, and the deterministic 95% sequence-bootstrap CI of the median difference is entirely below zero"
+  },
+  "methods": [
+    "EXP036C_SOURCE",
+    "EXP040_TEMPORAL_CTTA",
+    "EXP041_DRIFT_CONTROL"
+  ],
+  "name": "Frozen downstream active-track vehicle-count evaluation",
+  "no_adaptation_execution": true,
+  "no_model_inference": true,
+  "no_new_threshold_tuning_after_results": true,
+  "no_retraining": true,
+  "no_shift_dataset": true,
+  "paired_comparisons": [
+    "EXP040_TEMPORAL_CTTA minus EXP036C_SOURCE",
+    "EXP041_DRIFT_CONTROL minus EXP036C_SOURCE"
+  ],
+  "prediction_unit": "One unique frozen tracker output row per (frame, class, track_id).",
+  "primary_classes": [
+    "car",
+    "bus"
+  ],
+  "primary_metric": "framewise combined-count MAE",
+  "primary_output": "combined car+bus active-track count per XML-present frame",
+  "scientific_question": "Do perception differences among the frozen source-only, temporal-CTTA, and drift-control systems translate into meaningful differences in downstream vehicle-count quality?",
+  "secondary_metrics": [
+    "RMSE",
+    "signed bias (prediction minus GT)",
+    "exact-count rate",
+    "classwise car MAE",
+    "classwise bus MAE"
+  ],
+  "stage": "M4-A",
+  "target_label_tuning": false,
+  "validation_sequences": [
+    "MVI_20012",
+    "MVI_20032",
+    "MVI_20033",
+    "MVI_20062",
+    "MVI_20063",
+    "MVI_39781",
+    "MVI_39861",
+    "MVI_40171",
+    "MVI_40172",
+    "MVI_40212",
+    "MVI_40241",
+    "MVI_40751",
+    "MVI_40752",
+    "MVI_40962",
+    "MVI_40981",
+    "MVI_40991",
+    "MVI_63521",
+    "MVI_63544",
+    "MVI_63553",
+    "MVI_63561"
+  ]
+}

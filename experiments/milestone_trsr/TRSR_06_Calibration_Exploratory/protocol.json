@@ -1,0 +1,171 @@
+{
+  "stage": "TRSR06 exploratory development",
+  "inputs": {
+    "roi_all_frame_features.csv": "759c5bdc9ad59f7f916fa73648f80ec990a9f28694ee98f8d48e40d0b07162cc",
+    "frame_metrics(1).csv": "b23ae432dcd6bea3ed6ec591e91d5516505143923073ae14a17a747fd2844ec7",
+    "protocol.json": "8c0a2b2db0e18dd36a51866617da67fb9ee2526b20c1ca9d16c3359915fd9745"
+  },
+  "runner_sha256": "8658ec0fb335171389833b39e4579cba391e9586de35424ab949204f99c33779",
+  "splits": [
+    {
+      "fold": 0,
+      "fit": [
+        "397",
+        "398",
+        "399",
+        "402",
+        "407",
+        "408",
+        "410",
+        "635"
+      ],
+      "calibration": [
+        "200",
+        "409"
+      ],
+      "test": [
+        "401"
+      ]
+    },
+    {
+      "fold": 1,
+      "fit": [
+        "200",
+        "397",
+        "398",
+        "399",
+        "409",
+        "410",
+        "635"
+      ],
+      "calibration": [
+        "401",
+        "407"
+      ],
+      "test": [
+        "402",
+        "408"
+      ]
+    },
+    {
+      "fold": 2,
+      "fit": [
+        "401",
+        "402",
+        "407",
+        "409",
+        "410",
+        "635"
+      ],
+      "calibration": [
+        "398",
+        "408"
+      ],
+      "test": [
+        "200",
+        "397",
+        "399"
+      ]
+    },
+    {
+      "fold": 3,
+      "fit": [
+        "200",
+        "397",
+        "398",
+        "399",
+        "401",
+        "407",
+        "409"
+      ],
+      "calibration": [
+        "402",
+        "408"
+      ],
+      "test": [
+        "410",
+        "635"
+      ]
+    },
+    {
+      "fold": 4,
+      "fit": [
+        "200",
+        "397",
+        "399",
+        "402",
+        "408",
+        "410"
+      ],
+      "calibration": [
+        "401",
+        "635"
+      ],
+      "test": [
+        "398",
+        "407",
+        "409"
+      ]
+    }
+  ],
+  "thresholds": [
+    10,
+    15,
+    20,
+    25,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+  ],
+  "features": [
+    "roi_count",
+    "roi_car",
+    "roi_bus",
+    "roi_low_conf",
+    "roi_mean_conf",
+    "roi_q25_conf",
+    "roi_median_area_px",
+    "roi_count_change",
+    "roi_soft_count",
+    "roi_car_ge_10",
+    "roi_car_ge_15",
+    "roi_car_ge_20",
+    "roi_car_ge_25",
+    "roi_car_ge_30",
+    "roi_car_ge_40",
+    "roi_car_ge_50",
+    "roi_car_ge_60",
+    "roi_car_ge_70",
+    "roi_car_ge_80",
+    "roi_car_ge_90",
+    "roi_bus_ge_10",
+    "roi_bus_ge_15",
+    "roi_bus_ge_20",
+    "roi_bus_ge_25",
+    "roi_bus_ge_30",
+    "roi_bus_ge_40",
+    "roi_bus_ge_50",
+    "roi_bus_ge_60",
+    "roi_bus_ge_70",
+    "roi_bus_ge_80",
+    "roi_bus_ge_90"
+  ],
+  "primary": "class_monotone",
+  "rounding": "np.rint then nonnegative",
+  "constraint": "nonnegative confidence increments; free intercept; ridge penalty 10 on increments, not intercept",
+  "gate": {
+    "relative_baseline": 0.1,
+    "relative_affine": 0.05,
+    "groups_improved": 8
+  },
+  "bootstrap": {
+    "seed": 42,
+    "reps": 10000,
+    "unit": "identifier prefix proxy group"
+  },
+  "note": "No test access; post-pivot exploratory; thresholds selected on calibration only; ROI configured using static benchmark metadata"
+}

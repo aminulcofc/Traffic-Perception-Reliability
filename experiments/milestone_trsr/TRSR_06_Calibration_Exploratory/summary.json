@@ -1,0 +1,161 @@
+{
+  "status": "TRSR06_DEVELOPMENT_COMPLETE",
+  "n": 53519,
+  "results": {
+    "fixed": {
+      "mae": 2.4073880304191033,
+      "bias": 1.0092303667856275,
+      "rmse": 3.4224395606894573,
+      "relative_baseline": 0.0,
+      "relative_affine": -0.1482234045397426,
+      "groups_improved": 0,
+      "groups_improved_vs_affine": 4,
+      "ci_vs_baseline": [
+        0.0,
+        0.0
+      ],
+      "ci_vs_affine": [
+        -0.6944332853687475,
+        0.25573445446481957
+      ]
+    },
+    "soft": {
+      "mae": 2.1045983669351074,
+      "bias": -1.009959079952914,
+      "rmse": 2.85863419449735,
+      "relative_baseline": 0.1257751802609416,
+      "relative_affine": -0.003805398853924391,
+      "groups_improved": 5,
+      "groups_improved_vs_affine": 5,
+      "ci_vs_baseline": [
+        -0.5405226173886741,
+        0.8600077161016183
+      ],
+      "ci_vs_affine": [
+        -0.3600305340162426,
+        0.28452264866049404
+      ]
+    },
+    "median": {
+      "mae": 2.5120424522132327,
+      "bias": 0.668697098226798,
+      "rmse": 3.4860552672408915,
+      "relative_baseline": -0.04347218664866004,
+      "relative_affine": -0.1981391866962543,
+      "groups_improved": 1,
+      "groups_improved_vs_affine": 2,
+      "ci_vs_baseline": [
+        -0.24243977287417254,
+        -0.01843803437647156
+      ],
+      "ci_vs_affine": [
+        -0.7803627618838299,
+        0.10251153322491219
+      ]
+    },
+    "threshold": {
+      "mae": 2.163493338814253,
+      "bias": -0.02709318186064762,
+      "rmse": 3.0834540467084186,
+      "relative_baseline": 0.10131091810836601,
+      "relative_affine": -0.03189583723230749,
+      "groups_improved": 3,
+      "groups_improved_vs_affine": 3,
+      "ci_vs_baseline": [
+        -0.43620862211789,
+        0.7498388414051946
+      ],
+      "ci_vs_affine": [
+        -0.705946829204826,
+        0.401479230828468
+      ]
+    },
+    "affine": {
+      "mae": 2.0966198920009718,
+      "bias": 0.14004372279003718,
+      "rmse": 2.879912433712612,
+      "relative_baseline": 0.12908934267818462,
+      "relative_affine": 0.0,
+      "groups_improved": 7,
+      "groups_improved_vs_affine": 0,
+      "ci_vs_baseline": [
+        -0.2557344544648196,
+        0.6944332853687475
+      ],
+      "ci_vs_affine": [
+        0.0,
+        0.0
+      ]
+    },
+    "ridge_multi": {
+      "mae": 1.7868607410452362,
+      "bias": -0.1295427791999103,
+      "rmse": 2.531960912370579,
+      "relative_baseline": 0.25775956411390777,
+      "relative_affine": 0.14774215971980864,
+      "groups_improved": 7,
+      "groups_improved_vs_affine": 8,
+      "ci_vs_baseline": [
+        -0.12682699418778728,
+        1.1319987881893632
+      ],
+      "ci_vs_affine": [
+        0.0714793233350995,
+        0.4874295789318718
+      ]
+    },
+    "hgb": {
+      "mae": 1.748145518414021,
+      "bias": -0.1723313215867262,
+      "rmse": 2.48097075852014,
+      "relative_baseline": 0.27384140141725066,
+      "relative_affine": 0.16620770169950727,
+      "groups_improved": 8,
+      "groups_improved_vs_affine": 9,
+      "ci_vs_baseline": [
+        -0.15061481660339143,
+        1.1675452360677554
+      ],
+      "ci_vs_affine": [
+        0.07635224867570341,
+        0.5621513076479574
+      ]
+    },
+    "class_monotone": {
+      "mae": 1.8411405295315681,
+      "bias": 0.02204824454866496,
+      "rmse": 2.5637921403322075,
+      "relative_baseline": 0.2352123935703696,
+      "relative_affine": 0.12185297079556912,
+      "groups_improved": 8,
+      "groups_improved_vs_affine": 8,
+      "ci_vs_baseline": [
+        -0.1385340664146404,
+        1.0875608357418947
+      ],
+      "ci_vs_affine": [
+        0.07450159604601883,
+        0.40975736457506523
+      ]
+    },
+    "shared_monotone": {
+      "mae": 1.8505016909882472,
+      "bias": 0.011042807227339824,
+      "rmse": 2.5797288670851466,
+      "relative_baseline": 0.23132387982086444,
+      "relative_affine": 0.11738808829951253,
+      "groups_improved": 9,
+      "groups_improved_vs_affine": 8,
+      "ci_vs_baseline": [
+        -0.14623554838184677,
+        1.079500693967074
+      ],
+      "ci_vs_affine": [
+        0.07268882282765025,
+        0.39930720561267263
+      ]
+    }
+  },
+  "gate_pass": true,
+  "independent_test_access": false
+}

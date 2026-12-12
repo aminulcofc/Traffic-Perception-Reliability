@@ -1,0 +1,17 @@
+﻿mode: val
+
+model: C:/Users/aminu/traffic-ctta-thesis/experiments/EXP-001_YOLO11s_D0_ClearDay_Train/weights/best.pt
+data: configs/bdd100k_D2_RainyDay.yaml
+
+imgsz: 640
+batch: 8
+device: 0
+workers: 2
+
+split: val
+plots: true
+save_json: false
+
+project: C:/Users/aminu/traffic-ctta-thesis/experiments
+name: EXP-004_YOLO11s_D2_RainyDay_Frozen
+exist_ok: false

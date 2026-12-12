@@ -1,0 +1,23 @@
+{
+  "status": "A2_DEVELOPMENT_COMPLETE",
+  "n": 53519,
+  "unconstrained_mae": 1.8016405388740446,
+  "monotone_mae": 1.8411405295315681,
+  "unconstrained_rmse": 2.5064203139958154,
+  "unconstrained_bias": -0.12276014125824473,
+  "monotone_advantage_ci95": [
+    -0.10229478783568888,
+    0.033901027547326885
+  ],
+  "groups_monotone_better": 5,
+  "unconstrained_training_mae": 1.6653338066854761,
+  "unconstrained_negative_increments": 11,
+  "inputs": {
+    "roi": "759c5bdc9ad59f7f916fa73648f80ec990a9f28694ee98f8d48e40d0b07162cc",
+    "metrics": "b23ae432dcd6bea3ed6ec591e91d5516505143923073ae14a17a747fd2844ec7",
+    "protocol": "e1272b265f92387260b1ed4bfe17cab5fd958b4333566fda502ce587b14d6f56",
+    "predictions": "d06b566c8d6031f13fcc003510c173eecc12caac11d45f086b24c223c44cc05b"
+  },
+  "runner_sha256": "850084d880083bb128fb64d3083da9f2967b751e5b8e08a6deb8c21d4ce43ba2",
+  "independent_test_access": false
+}

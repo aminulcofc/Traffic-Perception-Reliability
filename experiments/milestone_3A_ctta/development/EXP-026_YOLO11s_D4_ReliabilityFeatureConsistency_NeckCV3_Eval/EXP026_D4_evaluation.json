@@ -1,0 +1,19 @@
+{
+  "checkpoint": "experiments\\milestone_3A_ctta\\development\\EXP-025_YOLO11s_D4_ReliabilityFeatureConsistency_NeckCV3\\EXP-025_ReliabilityFeatureConsistency_NeckCV3_clean_fp32.pt",
+  "checkpoint_sha256": "CA9EBCFB05BA5612DA68D30B02F55002638426E8A8AC9D72DC51F80148995E90",
+  "dataset": "configs/bdd100k_D4_ClearNight.yaml",
+  "precision": 0.0003683134394341291,
+  "recall": 0.012168626305411524,
+  "mAP50": 8.807789112440904e-05,
+  "mAP50_95": 3.7008362260470545e-05,
+  "class_maps": [
+    0.00014803344904188218,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "ground_truth_use": "evaluation only",
+  "adaptation_performed": false,
+  "parameter_update": false,
+  "hyperparameter_retuning": false
+}

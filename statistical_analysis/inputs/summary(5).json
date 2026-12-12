@@ -1,0 +1,104 @@
+{
+  "status": "TRSR13_COMPLETE",
+  "models": {
+    "YOLO11s": {
+      "direct": {
+        "frames": 2700,
+        "fps": 55.97624282052915,
+        "mean_ms": 17.86472170356622,
+        "p50_ms": 16.247600004135165,
+        "p95_ms": 27.209494992712266,
+        "p99_ms": 46.62646499884426,
+        "miss_40ms": 0.015185185185185185,
+        "miss_50ms": 0.0077777777777777776,
+        "decode_ms_mean": 2.4938923704299936,
+        "preprocess_ms_mean": 1.1363108148173153,
+        "detector_ms_mean": 13.086586444384281,
+        "tracker_ms_mean": 0.00036714811425621585,
+        "count_ms_mean": 1.147564925820377,
+        "trial_fps": [
+          53.400000901554606,
+          58.639287835801134,
+          56.13511772739858
+        ],
+        "peak_cuda_allocated_bytes": 106523136,
+        "peak_cuda_reserved_bytes": 125829120,
+        "sampled_peak_rss_bytes": 1253396480
+      },
+      "tracked": {
+        "frames": 2700,
+        "fps": 50.85316515236666,
+        "mean_ms": 19.664459370499202,
+        "p50_ms": 18.01685000100406,
+        "p95_ms": 32.428179996350075,
+        "p99_ms": 40.54701900531648,
+        "miss_40ms": 0.013333333333333334,
+        "miss_50ms": 0.0007407407407407407,
+        "decode_ms_mean": 2.297885740834452,
+        "preprocess_ms_mean": 1.1735805554457732,
+        "detector_ms_mean": 13.474368148109297,
+        "tracker_ms_mean": 2.5777906667402326,
+        "count_ms_mean": 0.14083425936944508,
+        "trial_fps": [
+          50.88754062113366,
+          51.06876744887276,
+          50.60533454509655
+        ],
+        "peak_cuda_allocated_bytes": 106520064,
+        "peak_cuda_reserved_bytes": 125829120,
+        "sampled_peak_rss_bytes": 1254273024
+      }
+    },
+    "YOLOv8s": {
+      "direct": {
+        "frames": 2700,
+        "fps": 69.04384011488033,
+        "mean_ms": 14.483551296337586,
+        "p50_ms": 13.376950002566446,
+        "p95_ms": 21.437799994600937,
+        "p99_ms": 27.980811002780676,
+        "miss_40ms": 0.00037037037037037035,
+        "miss_50ms": 0.0,
+        "decode_ms_mean": 2.14537562975979,
+        "preprocess_ms_mean": 1.0991268517035577,
+        "detector_ms_mean": 10.054940000166729,
+        "tracker_ms_mean": 0.0003432591350887109,
+        "count_ms_mean": 1.18376555557242,
+        "trial_fps": [
+          70.92101002294022,
+          72.48641691024015,
+          64.28895353090012
+        ],
+        "peak_cuda_allocated_bytes": 104838656,
+        "peak_cuda_reserved_bytes": 121634816,
+        "sampled_peak_rss_bytes": 1265434624
+      },
+      "tracked": {
+        "frames": 2700,
+        "fps": 59.71020131452562,
+        "mean_ms": 16.747557000058737,
+        "p50_ms": 15.174849999311846,
+        "p95_ms": 29.433959994639736,
+        "p99_ms": 36.9455830004881,
+        "miss_40ms": 0.0033333333333333335,
+        "miss_50ms": 0.0,
+        "decode_ms_mean": 2.2254514073817213,
+        "preprocess_ms_mean": 1.1626946666823372,
+        "detector_ms_mean": 10.289627481489097,
+        "tracker_ms_mean": 2.910464259184664,
+        "count_ms_mean": 0.15931918532091746,
+        "trial_fps": [
+          63.373103570995134,
+          65.5550024172552,
+          52.059635051349744
+        ],
+        "peak_cuda_allocated_bytes": 104841728,
+        "peak_cuda_reserved_bytes": 121634816,
+        "sampled_peak_rss_bytes": 1265434624
+      }
+    }
+  },
+  "measured_frames": 10800,
+  "frame_runtime_sha256": "2843f35dc02a6401d0d402a251063e6b91571f50b2065f4e49ccf0d683d03fd4",
+  "trial_metrics_sha256": "7d3aa2e55a6f868e378a853bb4e3af2bd71fba37592d286b6d5971d39bb5a358"
+}

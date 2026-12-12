@@ -1,0 +1,29 @@
+{
+  "stage": "TRSR-02 exploratory LOSO",
+  "features": [
+    "count",
+    "car_count",
+    "bus_count",
+    "low_conf_count",
+    "mean_conf",
+    "min_conf",
+    "q25_conf",
+    "median_area",
+    "small_fraction",
+    "brightness",
+    "contrast",
+    "blur",
+    "count_change",
+    "frame_difference"
+  ],
+  "budget": 0.2,
+  "threshold": "80th percentile of training scores; learned scores also require nonnegative predicted utility",
+  "clock": "annotated frames only, not deployed",
+  "models": {
+    "ridge": "StandardScaler + Ridge(alpha=10)",
+    "hgb": "HistGradientBoostingRegressor(max_iter=100,max_leaf_nodes=15,min_samples_leaf=40,l2_regularization=1,random_state=42)"
+  },
+  "csv_sha256": "e253c9346cf40fbafa56235e9036d17ac1cb968889d7632b3d2d49fd1c480acc",
+  "runner_sha256": "b8725894fe884bc2906a0cef4d99ff3158842a3b3c8f6c05d32f8850c8a47e3a",
+  "sklearn": "1.8.0"
+}

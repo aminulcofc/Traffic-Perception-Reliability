@@ -1,0 +1,127 @@
+{
+  "stage": "TRSR07 exploratory after TRSR06",
+  "inputs": {
+    "/mnt/data/roi_all_frame_features.csv": "759c5bdc9ad59f7f916fa73648f80ec990a9f28694ee98f8d48e40d0b07162cc",
+    "/mnt/data/frame_metrics(1).csv": "b23ae432dcd6bea3ed6ec591e91d5516505143923073ae14a17a747fd2844ec7",
+    "/mnt/data/TRSR06_calibration_v1/protocol.json": "e1272b265f92387260b1ed4bfe17cab5fd958b4333566fda502ce587b14d6f56",
+    "/mnt/data/TRSR06_calibration_v1/weights.json": "d97f133083a6112203a8cc4f04a7a0511bb1bbff202d021a5a241977d9594c25",
+    "/mnt/data/TRSR06_calibration_v1/predictions.csv": "d06b566c8d6031f13fcc003510c173eecc12caac11d45f086b24c223c44cc05b"
+  },
+  "runner_sha256": "08c27797909410a082bfe1d6c7da5ee3adef0495310bb7d0115e668ef6127033",
+  "splits": [
+    {
+      "fold": 0,
+      "fit": [
+        "397",
+        "398",
+        "399",
+        "402",
+        "407",
+        "408",
+        "410",
+        "635"
+      ],
+      "calibration": [
+        "200",
+        "409"
+      ],
+      "test": [
+        "401"
+      ]
+    },
+    {
+      "fold": 1,
+      "fit": [
+        "200",
+        "397",
+        "398",
+        "399",
+        "409",
+        "410",
+        "635"
+      ],
+      "calibration": [
+        "401",
+        "407"
+      ],
+      "test": [
+        "402",
+        "408"
+      ]
+    },
+    {
+      "fold": 2,
+      "fit": [
+        "401",
+        "402",
+        "407",
+        "409",
+        "410",
+        "635"
+      ],
+      "calibration": [
+        "398",
+        "408"
+      ],
+      "test": [
+        "200",
+        "397",
+        "399"
+      ]
+    },
+    {
+      "fold": 3,
+      "fit": [
+        "200",
+        "397",
+        "398",
+        "399",
+        "401",
+        "407",
+        "409"
+      ],
+      "calibration": [
+        "402",
+        "408"
+      ],
+      "test": [
+        "410",
+        "635"
+      ]
+    },
+    {
+      "fold": 4,
+      "fit": [
+        "200",
+        "397",
+        "399",
+        "402",
+        "408",
+        "410"
+      ],
+      "calibration": [
+        "401",
+        "635"
+      ],
+      "test": [
+        "398",
+        "407",
+        "409"
+      ]
+    }
+  ],
+  "support": "LedoitWolf Mahalanobis distance on six transformed ROI features; scaler/covariance fit groups only; 95th percentile fit distance",
+  "gate": "min(1, cutoff/distance), distance is squared Mahalanobis",
+  "calibration": "choose lambda from 0,.25,.5,.75,1 minimizing equal-group MAE on calibration groups subject to no calibration group worsening by more than 0.1 count/frame; tie smaller lambda",
+  "primary": "support_guard",
+  "comparators": [
+    "fixed",
+    "class_monotone",
+    "hgb",
+    "ridge_multi",
+    "affine",
+    "constant_shrink",
+    "support_only"
+  ],
+  "note": "All development exposed; not a formal risk guarantee. Annotation-filtered regions assumed configured. No additional detector inference. No model selection on outer held-out labels within fold."
+}

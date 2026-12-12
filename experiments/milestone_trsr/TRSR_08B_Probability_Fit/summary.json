@@ -1,0 +1,30 @@
+{
+  "status": "B7_DEVELOPMENT_COMPLETE",
+  "n": 53519,
+  "detections": 679314,
+  "matches": 295197,
+  "mae": 2.109886208636185,
+  "rmse": 2.946932497310716,
+  "bias": -1.2981744800911825,
+  "monotone_mae": 1.8411405295315681,
+  "fixed_mae": 2.4073880304191033,
+  "monotone_advantage_ci95": [
+    -0.02608466512354284,
+    0.6097538203809602
+  ],
+  "groups_monotone_better": 8,
+  "training_mae": 2.036379603505297,
+  "oof_brier": 0.12057138408973656,
+  "raw_brier": 0.1234474703669548,
+  "sklearn": "1.8.0",
+  "inputs": {
+    "npz": "83ad00d9667085ac077e6bfd8b6de3cdbba90b716584330119686f02dc072cea",
+    "summary": "e8666033cf959c13acbaaf559a4c1a666005546961207a04516e403d7974dc05",
+    "protocol": "9e6f722081fe09b0fa57d8ced43cdcdcb889e969f32fac791c13cd24de5ac487",
+    "folds": "e1272b265f92387260b1ed4bfe17cab5fd958b4333566fda502ce587b14d6f56",
+    "predictions": "d06b566c8d6031f13fcc003510c173eecc12caac11d45f086b24c223c44cc05b",
+    "metrics": "b23ae432dcd6bea3ed6ec591e91d5516505143923073ae14a17a747fd2844ec7"
+  },
+  "runner_sha256": "e6a7cf01a395c3c9d0daaef6f4a0da24ebc99005ca8669343dfca50d0b72f066",
+  "independent_test_access": false
+}

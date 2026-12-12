@@ -1,0 +1,220 @@
+{
+  "status": "TRSR_01_COMPLETE",
+  "frames_processed": 6665,
+  "frames_evaluated": 6473,
+  "gt": 48044,
+  "low_mae": 2.410319789896493,
+  "high_mae": 2.6252124208249654,
+  "beneficial_frames": 2296,
+  "harmful_frames": 2683,
+  "unchanged_frames": 1494,
+  "oracle": [
+    {
+      "budget": 0.1,
+      "selected": 647,
+      "oracle_mae": 2.114475513672177,
+      "relative_mae_reduction": 0.12274067427252916,
+      "random_matched_mean_mae": 2.4323343117565273,
+      "random_seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "estimated_cascade_ms": 36.45738792561066
+    },
+    {
+      "budget": 0.2,
+      "selected": 1294,
+      "oracle_mae": 1.9507183686080642,
+      "relative_mae_reduction": 0.1906806819638508,
+      "random_matched_mean_mae": 2.453267418507647,
+      "random_seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "estimated_cascade_ms": 39.81280741901516
+    },
+    {
+      "budget": 0.3,
+      "selected": 1941,
+      "oracle_mae": 1.850764714969875,
+      "relative_mae_reduction": 0.23214972439430842,
+      "random_matched_mean_mae": 2.4720917657963852,
+      "random_seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "estimated_cascade_ms": 43.16822691241965
+    }
+  ],
+  "oracle_gate_pass": true,
+  "ap": {
+    "low": {
+      "per_class": {
+        "car": {
+          "ap50": 0.779438165571322,
+          "ap70": 0.6674963232088303,
+          "ap75": 0.5508158344024271,
+          "map50_95": 0.4830224177642678
+        },
+        "bus": {
+          "ap50": 0.40582787003118737,
+          "ap70": 0.2876777681640225,
+          "ap75": 0.21429000325592934,
+          "map50_95": 0.22719683662602924
+        }
+      },
+      "map50": 0.5926330178012547,
+      "map70": 0.4775870456864264,
+      "map75": 0.3825529188291782,
+      "map50_95": 0.3551096271951485,
+      "evaluated_class_ids": [
+        0,
+        1
+      ]
+    },
+    "high": {
+      "per_class": {
+        "car": {
+          "ap50": 0.7602814592782443,
+          "ap70": 0.6571361147969272,
+          "ap75": 0.5540864881613454,
+          "map50_95": 0.4797114665039962
+        },
+        "bus": {
+          "ap50": 0.47832968421518485,
+          "ap70": 0.41773851166240694,
+          "ap75": 0.32434670169480406,
+          "map50_95": 0.2989189467817669
+        }
+      },
+      "map50": 0.6193055717467146,
+      "map70": 0.537437313229667,
+      "map75": 0.43921659492807474,
+      "map50_95": 0.38931520664288155,
+      "evaluated_class_ids": [
+        0,
+        1
+      ]
+    }
+  },
+  "latency": {
+    "low": {
+      "mean_ms": 33.10196843220617,
+      "p50_ms": 31.751500006066635,
+      "p95_ms": 60.58634000073652
+    },
+    "high": {
+      "mean_ms": 33.569753293365196,
+      "p50_ms": 30.968299994128756,
+      "p95_ms": 60.05516000150236
+    }
+  },
+  "per_sequence": [
+    {
+      "sequence": "MVI_20034",
+      "processed": 800,
+      "evaluated": 800,
+      "gt": 9446,
+      "low_mae": 1.86625,
+      "high_mae": 1.88875,
+      "predictions_sha256": "3b5821d6685a433158ab4df8a2666f678734515d8f82b84ad59a92f231f45811",
+      "peak_cuda_allocated_bytes": 144771072
+    },
+    {
+      "sequence": "MVI_20065",
+      "processed": 1200,
+      "evaluated": 1200,
+      "gt": 15457,
+      "low_mae": 2.4575,
+      "high_mae": 3.3091666666666666,
+      "predictions_sha256": "2e703d92824c7f64548daed47f81a32048cddee2ed404347e5de328415e83cfb",
+      "peak_cuda_allocated_bytes": 144771072
+    },
+    {
+      "sequence": "MVI_39931",
+      "processed": 1270,
+      "evaluated": 1082,
+      "gt": 3931,
+      "low_mae": 1.689463955637708,
+      "high_mae": 0.7310536044362292,
+      "predictions_sha256": "7f0368db0f7b115eb4a3a3ffd62ef7856c5923018be159cbd1d591a88569e460",
+      "peak_cuda_allocated_bytes": 144771072
+    },
+    {
+      "sequence": "MVI_40131",
+      "processed": 1645,
+      "evaluated": 1645,
+      "gt": 14355,
+      "low_mae": 2.5483282674772036,
+      "high_mae": 2.296048632218845,
+      "predictions_sha256": "36c7ea84a061da9960a33b7b145ea12c9c77f3cca2deff3ffbe7d6d596a8d73d",
+      "peak_cuda_allocated_bytes": 144771072
+    },
+    {
+      "sequence": "MVI_40152",
+      "processed": 1750,
+      "evaluated": 1746,
+      "gt": 4855,
+      "low_mae": 2.943871706758305,
+      "high_mae": 3.9765177548682704,
+      "predictions_sha256": "a1ea5f32a36b4b3f9ac8b8588be6c97709692d396139f41303443211ea276911",
+      "peak_cuda_allocated_bytes": 144771072
+    }
+  ],
+  "optimizer_steps": 0,
+  "interpretation": "Offline count oracle on exposed development only; no deployed router, tracking or end-to-end FPS evaluated."
+}

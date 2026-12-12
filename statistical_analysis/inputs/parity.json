@@ -1,0 +1,242 @@
+[
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_39031",
+    "frame": 1
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_39031",
+    "frame": 2
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_39031",
+    "frame": 3
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_39031",
+    "frame": 4
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_39031",
+    "frame": 5
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_39031",
+    "frame": 6
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_39031",
+    "frame": 7
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_39031",
+    "frame": 8
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40701",
+    "frame": 1
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40701",
+    "frame": 2
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40701",
+    "frame": 3
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40701",
+    "frame": 4
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40701",
+    "frame": 5
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40701",
+    "frame": 6
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40701",
+    "frame": 7
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40701",
+    "frame": 8
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40851",
+    "frame": 1
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40851",
+    "frame": 2
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40851",
+    "frame": 3
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40851",
+    "frame": 4
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40851",
+    "frame": 5
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40851",
+    "frame": 6
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40851",
+    "frame": 7
+  },
+  {
+    "model": "YOLO11s",
+    "sequence": "MVI_40851",
+    "frame": 8
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_39031",
+    "frame": 1
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_39031",
+    "frame": 2
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_39031",
+    "frame": 3
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_39031",
+    "frame": 4
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_39031",
+    "frame": 5
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_39031",
+    "frame": 6
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_39031",
+    "frame": 7
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_39031",
+    "frame": 8
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40701",
+    "frame": 1
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40701",
+    "frame": 2
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40701",
+    "frame": 3
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40701",
+    "frame": 4
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40701",
+    "frame": 5
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40701",
+    "frame": 6
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40701",
+    "frame": 7
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40701",
+    "frame": 8
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40851",
+    "frame": 1
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40851",
+    "frame": 2
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40851",
+    "frame": 3
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40851",
+    "frame": 4
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40851",
+    "frame": 5
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40851",
+    "frame": 6
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40851",
+    "frame": 7
+  },
+  {
+    "model": "YOLOv8s",
+    "sequence": "MVI_40851",
+    "frame": 8
+  }
+]

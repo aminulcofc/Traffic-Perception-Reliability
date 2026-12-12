@@ -1,0 +1,35 @@
+{
+  "status": "M3B_STATE_DRIFT_DISCOVERY_PASS",
+  "primary_predictor": "student_source_relative_l2",
+  "primary_outcome": "adaptive_minus_source_soft_iou_f1",
+  "sampled_observations": 4651,
+  "eligible_sequences": 36,
+  "median_sequence_spearman_rho": -0.06719825319050723,
+  "bootstrap_95_ci": [
+    -0.11507491333933936,
+    -0.012140078711670532
+  ],
+  "direction_counts": {
+    "negative": 25,
+    "positive": 11,
+    "zero": 0
+  },
+  "negative_fraction": 0.6944444444444444,
+  "one_sided_wilcoxon_p": 0.00522884818201419,
+  "success_criteria": {
+    "median_rho_less_than_zero": true,
+    "ci_upper_less_than_zero": true,
+    "one_sided_p_less_than_0_05": true,
+    "at_least_two_thirds_negative": true
+  },
+  "discovery_pass": true,
+  "decision": "Authorize EXP-041 state-drift-control intervention.",
+  "validation_outcomes_accessed": false,
+  "held_out_test_access": false,
+  "hashes": {
+    "protocol": "E24F3993D12D2272D641FBE93D3EF4B34155B496FDD7997CAEE27807834B8B5D",
+    "state_drift_observations": "9B08A29AD3E1AC661E0E7D5A7C7FDCC29B0377B9ED99E72EF38F2261397F804C",
+    "aligned_dataset": "DB3F8BF9CB2EDEFD76BD519E313E53F84C51EDD9FA2CFD1E4F4E6A6893D24E48",
+    "sequence_effects": "646BA1ACFB55D890E7BA6960F40888693777A07790F1B6B2DFDA9D34B133B7C2"
+  }
+}

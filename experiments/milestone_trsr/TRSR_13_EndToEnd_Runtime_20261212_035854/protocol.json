@@ -1,0 +1,51 @@
+{
+  "stage": "TRSR13",
+  "scope": "runtime only, exposed Test40 subset",
+  "sequences": [
+    "MVI_39031",
+    "MVI_40701",
+    "MVI_40851"
+  ],
+  "warmup_frames_per_sequence": 50,
+  "measured_frames_per_sequence": 300,
+  "repetitions": 3,
+  "modes": [
+    "direct",
+    "tracked"
+  ],
+  "model_order_by_trial": [
+    "YOLO11s,YOLOv8s",
+    "YOLOv8s,YOLO11s",
+    "YOLO11s,YOLOv8s"
+  ],
+  "mode_order": "alternates by trial and model index",
+  "timing": "wall clock per frame, CUDA synchronization after preprocessing and detector; no capture/display/network/metric evaluation or result disk writes in timed path; OS file cache not flushed",
+  "memory": "peak PyTorch allocated/reserved CUDA bytes per trial/mode; sampled process RSS if psutil present",
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "ultralytics": "8.4.131",
+  "numpy": "2.2.6",
+  "opencv": "5.0.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "tracker": {
+    "ultralytics_version": "8.4.131",
+    "bytetrack_source_path": "C:\\Users\\aminu\\miniconda3\\envs\\traffic-ctta\\lib\\site-packages\\ultralytics\\trackers\\byte_tracker.py",
+    "bytetrack_source_sha256": "8A0128E453B05F19693247B6B2BDEDFE33A89E9321F3C47671EB09289627932C",
+    "bytetrack_config_path": "C:\\Users\\aminu\\miniconda3\\envs\\traffic-ctta\\Lib\\site-packages\\ultralytics\\cfg\\trackers\\bytetrack.yaml",
+    "bytetrack_config_sha256": "395701D947A749179DEE3E327B1181B730C4CA98E7CAC5A2AB05280AAE573B8B",
+    "bytetrack_config": {
+      "tracker_type": "bytetrack",
+      "track_high_thresh": 0.25,
+      "track_low_thresh": 0.1,
+      "new_track_thresh": 0.25,
+      "track_buffer": 30,
+      "match_thresh": 0.8,
+      "fuse_score": true
+    }
+  },
+  "checkpoints": {
+    "YOLO11s": "d870eb51efb7815fe73f4169924134cce5af12bd5714f605af519c01dd28ba4a",
+    "YOLOv8s": "1ef51a0156be6f834dcab8441be7267cbb1ce9296c5f3d033db9e60c5f4574bc"
+  },
+  "runner_sha256": "18003902512b4a06ee94500ed87373bbd24344eacf445c6fc12b309f574aed29"
+}

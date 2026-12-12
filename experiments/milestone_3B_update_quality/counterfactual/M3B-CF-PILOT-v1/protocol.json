@@ -1,0 +1,25 @@
+{
+  "experiment": "M3B-CF-PILOT-v1",
+  "purpose": "Bit-exact feasibility pilot for paired immediate UPDATE-vs-SKIP causal audit.",
+  "sequence": "MVI_20011",
+  "sample_count": 5,
+  "sampling_seed": "M3B-CF-PILOT-v1",
+  "sampling_rule": "SHA256 rank among frozen EXP-040 temporal-active optimizer-step frames; GT is not consulted.",
+  "selected_frames": [
+    206,
+    208,
+    289,
+    386,
+    607
+  ],
+  "treatment": "canonical EXP-040 optimizer update at frame t",
+  "counterfactual": "temporarily restore exact pre-update student trainable cv3 parameters, predict frame t+1 once, then restore canonical post-update parameters",
+  "outcome_horizon": "t+1 only",
+  "canonical_trajectory": "must remain identical to frozen EXP-040 after temporary branch",
+  "target_labels_used_for_sampling_or_adaptation": false,
+  "held_out_test_access": false,
+  "source_hashes": {
+    "exp040_runner": "185FCFB90EB69F66CC05596886A3A12125EF4E7F9E4C94A0561214E438DD0DFD",
+    "frozen_diagnostic": "ED6349A5776D5E4333BDF48D58F16E50C36C3EE96E6D6EB7F8F3FC5BD71AB8E2"
+  }
+}

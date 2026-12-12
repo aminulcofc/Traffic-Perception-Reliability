@@ -1,0 +1,22 @@
+{
+  "status": "M3B_CF_CONTINUOUS_PILOT_COMPLETE",
+  "endpoint": "CONTINUOUS_SOFT_IOU_F1_V1",
+  "sample_count": 5,
+  "positive_effects": 0,
+  "zero_effects": 4,
+  "negative_effects": 1,
+  "nonzero_effect_count": 1,
+  "mean_delta_soft_iou_f1": -4.7736487910347844e-05,
+  "median_delta_soft_iou_f1": 0.0,
+  "min_delta_soft_iou_f1": -0.00023868243955173923,
+  "max_delta_soft_iou_f1": 0.0,
+  "sampling_used_gt": false,
+  "evaluation_used_train_gt": true,
+  "held_out_test_access": false,
+  "decision_rule": "If the continuous endpoint produces measurable nonzero treatment effects across the pilot, proceed directly to the frozen larger counterfactual discovery audit. Otherwise close this mechanism-discovery branch.",
+  "hashes": {
+    "protocol": "4B9E7B192F1ED6FED1A4F578229DDEEDDB6193E67ACD5EAEC824E5340A56F212",
+    "evaluation_csv": "9BEF6825A720355D6D34799AEB977F4E68C5492ED13B02D4939BAD1E2B4EB1B9",
+    "xml": "19B82F03F779023EC9B585DC47F334F6FE817FC9C56D816779A6C65685B1DA08"
+  }
+}

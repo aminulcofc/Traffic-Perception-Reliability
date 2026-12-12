@@ -1,0 +1,267 @@
+{
+  "status": "TRSR_04_COMPLETE",
+  "processed": 54864,
+  "evaluated": 53519,
+  "groups": [
+    "200",
+    "397",
+    "398",
+    "399",
+    "401",
+    "402",
+    "407",
+    "408",
+    "409",
+    "410",
+    "635"
+  ],
+  "pooled": {
+    "10": {
+      "always_high": {
+        "mae": 2.7739681234701696,
+        "rate": 1.0,
+        "relative_reduction": -0.15227295658990553,
+        "random_same_rate_mae": 2.7739681234701696,
+        "positive_groups": 7
+      },
+      "always_low": {
+        "mae": 2.4073880304191033,
+        "rate": 0.0,
+        "relative_reduction": 0.0,
+        "random_same_rate_mae": 2.4073880304191033,
+        "positive_groups": 0
+      },
+      "confidence": {
+        "mae": 2.4013527905977314,
+        "rate": 0.03922426363371245,
+        "relative_reduction": 0.0025069659502798174,
+        "random_same_rate_mae": 2.4052720889218673,
+        "positive_groups": 7
+      },
+      "failure_ridge": {
+        "mae": 2.420598292195295,
+        "rate": 0.023622047244094488,
+        "relative_reduction": -0.0054873836744515165,
+        "random_same_rate_mae": 2.423352461939608,
+        "positive_groups": 5
+      },
+      "hgb": {
+        "mae": 2.406659317251817,
+        "rate": 0.03612569262175561,
+        "relative_reduction": 0.0003026986751110974,
+        "random_same_rate_mae": 2.4125256665452173,
+        "positive_groups": 4
+      },
+      "motion": {
+        "mae": 2.439769053980829,
+        "rate": 0.05358705161854768,
+        "relative_reduction": -0.013450687281222657,
+        "random_same_rate_mae": 2.43754811753478,
+        "positive_groups": 2
+      },
+      "oracle": {
+        "mae": 2.1724994861637925,
+        "rate": 0.09775080198308544,
+        "relative_reduction": 0.09756987294417134,
+        "random_same_rate_mae": 2.4380640654466412,
+        "positive_groups": 11
+      },
+      "periodic": {
+        "mae": 2.442683906649975,
+        "rate": 0.09984689413823272,
+        "relative_reduction": -0.014661481981667416,
+        "random_same_rate_mae": 2.4439402980580436,
+        "positive_groups": 7
+      },
+      "ridge": {
+        "mae": 2.4064537827687364,
+        "rate": 0.040573053368328955,
+        "relative_reduction": 0.0003880752245013975,
+        "random_same_rate_mae": 2.408945724629218,
+        "positive_groups": 4
+      },
+      "small_objects": {
+        "mae": 2.428427287505372,
+        "rate": 0.06359361329833771,
+        "relative_reduction": -0.008739454055774304,
+        "random_same_rate_mae": 2.428705053631048,
+        "positive_groups": 6
+      }
+    },
+    "20": {
+      "always_high": {
+        "mae": 2.7739681234701696,
+        "rate": 1.0,
+        "relative_reduction": -0.15227295658990553,
+        "random_same_rate_mae": 2.7739681234701696,
+        "positive_groups": 7
+      },
+      "always_low": {
+        "mae": 2.4073880304191033,
+        "rate": 0.0,
+        "relative_reduction": 0.0,
+        "random_same_rate_mae": 2.4073880304191033,
+        "positive_groups": 0
+      },
+      "confidence": {
+        "mae": 2.3984939927876083,
+        "rate": 0.0886920384951881,
+        "relative_reduction": 0.003694476137254293,
+        "random_same_rate_mae": 2.406212384582032,
+        "positive_groups": 8
+      },
+      "failure_ridge": {
+        "mae": 2.435247295353052,
+        "rate": 0.05132691746864975,
+        "relative_reduction": -0.011572403194635318,
+        "random_same_rate_mae": 2.4389081134054678,
+        "positive_groups": 7
+      },
+      "hgb": {
+        "mae": 2.418673742035539,
+        "rate": 0.09357684456109652,
+        "relative_reduction": -0.004687948711978439,
+        "random_same_rate_mae": 2.425063810880799,
+        "positive_groups": 4
+      },
+      "motion": {
+        "mae": 2.4834918440180123,
+        "rate": 0.11982356372120152,
+        "relative_reduction": -0.03161260778789367,
+        "random_same_rate_mae": 2.478457068373782,
+        "positive_groups": 2
+      },
+      "oracle": {
+        "mae": 2.0493095909863785,
+        "rate": 0.18646106736657916,
+        "relative_reduction": 0.14874147204694158,
+        "random_same_rate_mae": 2.448690049014609,
+        "positive_groups": 11
+      },
+      "periodic": {
+        "mae": 2.4788206057661766,
+        "rate": 0.19996719160104987,
+        "relative_reduction": -0.029672231665386125,
+        "random_same_rate_mae": 2.480599920983707,
+        "positive_groups": 6
+      },
+      "ridge": {
+        "mae": 2.4075935649021845,
+        "rate": 0.08672353455818023,
+        "relative_reduction": -8.537654939048454e-05,
+        "random_same_rate_mae": 2.411387843362184,
+        "positive_groups": 4
+      },
+      "small_objects": {
+        "mae": 2.4430015508510996,
+        "rate": 0.11256926217556139,
+        "relative_reduction": -0.014793427557997913,
+        "random_same_rate_mae": 2.4455541362595294,
+        "positive_groups": 6
+      }
+    },
+    "30": {
+      "always_high": {
+        "mae": 2.7739681234701696,
+        "rate": 1.0,
+        "relative_reduction": -0.15227295658990553,
+        "random_same_rate_mae": 2.7739681234701696,
+        "positive_groups": 7
+      },
+      "always_low": {
+        "mae": 2.4073880304191033,
+        "rate": 0.0,
+        "relative_reduction": 0.0,
+        "random_same_rate_mae": 2.4073880304191033,
+        "positive_groups": 0
+      },
+      "confidence": {
+        "mae": 2.40867729217661,
+        "rate": 0.14504957713619132,
+        "relative_reduction": -0.0005355438098120835,
+        "random_same_rate_mae": 2.4248983681422582,
+        "positive_groups": 8
+      },
+      "failure_ridge": {
+        "mae": 2.4465703768755023,
+        "rate": 0.09539953339165938,
+        "relative_reduction": -0.01627587491559376,
+        "random_same_rate_mae": 2.456384059546792,
+        "positive_groups": 7
+      },
+      "hgb": {
+        "mae": 2.4431136605691437,
+        "rate": 0.14962452610090404,
+        "relative_reduction": -0.014839996584938111,
+        "random_same_rate_mae": 2.4472296689617723,
+        "positive_groups": 4
+      },
+      "motion": {
+        "mae": 2.514789140305312,
+        "rate": 0.18926800816564596,
+        "relative_reduction": -0.044613127808694544,
+        "random_same_rate_mae": 2.5152297753277755,
+        "positive_groups": 3
+      },
+      "oracle": {
+        "mae": 1.978717838524636,
+        "rate": 0.24588072324292798,
+        "relative_reduction": 0.17806443601027622,
+        "random_same_rate_mae": 2.4428616551532705,
+        "positive_groups": 11
+      },
+      "periodic": {
+        "mae": 2.514023057232011,
+        "rate": 0.29985053951589385,
+        "relative_reduction": -0.04429490612460325,
+        "random_same_rate_mae": 2.517273207282948,
+        "positive_groups": 6
+      },
+      "ridge": {
+        "mae": 2.412918776509277,
+        "rate": 0.13548046077573636,
+        "relative_reduction": -0.002297405329049114,
+        "random_same_rate_mae": 2.4168369140492887,
+        "positive_groups": 5
+      },
+      "small_objects": {
+        "mae": 2.493338814252882,
+        "rate": 0.1798082531350248,
+        "relative_reduction": -0.03570292065413964,
+        "random_same_rate_mae": 2.494503282616434,
+        "positive_groups": 6
+      }
+    }
+  },
+  "fallback": {
+    "hgb": {
+      "mae": 3.197462583381603,
+      "rmse": 4.468969936819208,
+      "bias": 1.2362151759188325,
+      "filtered_low_mae": 2.4073880304191033,
+      "groups_better_than_filtered_low": 4
+    },
+    "raw_count": {
+      "mae": 17.378687942599825,
+      "rmse": 23.807482084788994,
+      "bias": 16.739326220594556,
+      "filtered_low_mae": 2.4073880304191033,
+      "groups_better_than_filtered_low": 0
+    },
+    "raw_plus_median": {
+      "mae": 15.637511911657542,
+      "rmse": 20.922472269049315,
+      "bias": 11.638147200059791,
+      "filtered_low_mae": 2.4073880304191033,
+      "groups_better_than_filtered_low": 0
+    },
+    "ridge": {
+      "mae": 3.219099758964106,
+      "rmse": 4.205361472817911,
+      "bias": 0.760496272351875,
+      "filtered_low_mae": 2.4073880304191033,
+      "groups_better_than_filtered_low": 3
+    }
+  },
+  "limitations": "Exposed development; group proxy; no deployment, tracking or independent test; fallback predicts benchmark eligible counts from raw features without verified deployment ROI."
+}

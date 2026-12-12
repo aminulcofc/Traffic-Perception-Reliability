@@ -1,0 +1,17 @@
+﻿mode: val
+
+model: C:/Users/aminu/traffic-ctta-thesis/experiments/milestone_3A_ctta/development/EXP-011_YOLO11s_D4_AdaBN_Transductive/EXP-011_AdaBN_D4_fp32.pt
+data: configs/bdd100k_D0_ClearDay.yaml
+
+imgsz: 640
+batch: 8
+device: 0
+workers: 2
+
+split: val
+plots: true
+save_json: false
+
+project: C:/Users/aminu/traffic-ctta-thesis/experiments/milestone_3A_ctta/development
+name: EXP-013_YOLO11s_D0_AdaBN_SourceRetention
+exist_ok: false

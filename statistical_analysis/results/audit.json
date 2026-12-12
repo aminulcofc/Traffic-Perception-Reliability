@@ -1,0 +1,188 @@
+{
+  "status": "PASS",
+  "input_sha256": {
+    "summary(1).json": "d5a55799e7d96daf5685878f4f61b74dbb367f1e54e28cd816c58db817ce60a1",
+    "summary(2).json": "343bd6bd540124c573280696faf3f9821d6e7c4e7e08607ff5ded991cb7b28ac",
+    "summary(3).json": "ac3791851db4e1ab8b02154e5c736afde75a7d8c2c4f90517dc909f89f733004",
+    "summary(4).json": "25f5180d0718dd4927d93bab643072ae7b9e5d1c0805cdfb95ebc7144a36a1f6",
+    "summary(5).json": "18800dda9170d794ffe3b0800ab8c362a37d80c0cad88baed39c82a4e9ac2b17",
+    "frame_metrics(2).csv": "cccc7f4557f00bd77c6320e2e3201fc525c63fad9be131b147135f3408f1bef8",
+    "test_frame_metrics.csv": "b7b6f7688f3d27973c2d986f5019d8ad0ba19c65d9f918d700f5d072190e2abf",
+    "YOLO11s_frame_metrics.csv": "84aec323e03ef43bc5550da38897e4fb0f0b6a171b67084d28ce7398f1faa3fb",
+    "YOLOv8s_frame_metrics.csv": "ca1aeee7768cd460d18cb5ad3808c32bbb18e977712453db2e9bc936f2f9584b",
+    "frame_runtime.csv": "2843f35dc02a6401d0d402a251063e6b91571f50b2065f4e49ccf0d683d03fd4",
+    "trial_metrics.csv": "7d3aa2e55a6f868e378a853bb4e3af2bd71fba37592d286b6d5971d39bb5a358",
+    "strata_metrics.csv": "b12649fa0d4444f7f3246fb51ce45a6442b99e2a1c80b64409cc6e13a21c00fe"
+  },
+  "bootstrap": "paired cluster resampling, 10000 draws seed 42, frame-weighted MAE difference; positive favors comparison; descriptive post-hoc, 97.5% intervals also provided for two tracking comparisons",
+  "comparisons": [
+    {
+      "comparison": "YOLO11s tracked vs direct",
+      "base_mae": 3.7968023928641372,
+      "new_mae": 3.671355066142041,
+      "gain": 0.1254473267220966,
+      "relative_gain_pct": 3.3040256969355934,
+      "sequence_ci95": [
+        0.06957074138893905,
+        0.18940210858874018
+      ],
+      "sequence_ci975": [
+        0.06282051403060569,
+        0.19991694286902034
+      ],
+      "sequence_improved": 32,
+      "sequence_total": 40,
+      "group_ci95": [
+        0.06949291284304855,
+        0.207663050038643
+      ],
+      "group_ci975": [
+        0.06192408327329263,
+        0.2193696902738956
+      ],
+      "group_improved": 8,
+      "group_total": 8
+    },
+    {
+      "comparison": "YOLOv8s tracked vs direct",
+      "base_mae": 3.334555878006659,
+      "new_mae": 3.211672334288817,
+      "gain": 0.12288354371784144,
+      "relative_gain_pct": 3.6851547316489754,
+      "sequence_ci95": [
+        0.032362459483857624,
+        0.20664090137728314
+      ],
+      "sequence_ci975": [
+        0.019388907637344605,
+        0.21925908318534687
+      ],
+      "sequence_improved": 30,
+      "sequence_total": 40,
+      "group_ci95": [
+        0.03838890336025007,
+        0.2626711725667931
+      ],
+      "group_ci975": [
+        0.033426897587905756,
+        0.27544470647030345
+      ],
+      "group_improved": 8,
+      "group_total": 8
+    },
+    {
+      "comparison": "YOLOv8s vs YOLO11s tracked",
+      "base_mae": 3.671355066142041,
+      "new_mae": 3.211672334288817,
+      "gain": 0.45968273185322345,
+      "relative_gain_pct": 12.520792011987838,
+      "sequence_ci95": [
+        0.0020357271712784027,
+        0.9514536202112063
+      ],
+      "sequence_ci975": [
+        -0.05087741839250801,
+        1.0351970890471747
+      ],
+      "sequence_improved": 24,
+      "sequence_total": 40,
+      "group_ci95": [
+        -0.30236189732578567,
+        1.0394963974782347
+      ],
+      "group_ci975": [
+        -0.403831101314247,
+        1.1224881995143514
+      ],
+      "group_improved": 6,
+      "group_total": 8
+    },
+    {
+      "comparison": "YOLOv8s vs YOLO11s direct",
+      "base_mae": 3.7968023928641372,
+      "new_mae": 3.334555878006659,
+      "gain": 0.4622465148574786,
+      "relative_gain_pct": 12.174626620712292,
+      "sequence_ci95": [
+        -0.017134451196208406,
+        0.999891882937094
+      ],
+      "sequence_ci975": [
+        -0.0758963623251799,
+        1.0911496095825945
+      ],
+      "sequence_improved": 23,
+      "sequence_total": 40,
+      "group_ci95": [
+        -0.3339196894334587,
+        0.9890798558991294
+      ],
+      "group_ci975": [
+        -0.4406568466022874,
+        1.071723264321532
+      ],
+      "group_improved": 6,
+      "group_total": 8
+    },
+    {
+      "comparison": "YOLO11s monotonic vs direct",
+      "base_mae": 3.7968023928641372,
+      "new_mae": 4.207773247636513,
+      "gain": -0.4109708547723752,
+      "relative_gain_pct": -10.824130735504442,
+      "sequence_ci95": [
+        -0.8755536410953851,
+        0.04344915144546159
+      ],
+      "sequence_ci975": [
+        -0.9529895168557656,
+        0.1040337387806825
+      ],
+      "sequence_improved": 16,
+      "sequence_total": 40,
+      "group_ci95": [
+        -1.236225536204679,
+        0.5296616168766813
+      ],
+      "group_ci975": [
+        -1.3783076074972436,
+        0.663729866097419
+      ],
+      "group_improved": 4,
+      "group_total": 8
+    },
+    {
+      "comparison": "YOLOv8s monotonic vs direct",
+      "base_mae": 3.334555878006659,
+      "new_mae": 3.681734826499546,
+      "gain": -0.3471789484928873,
+      "relative_gain_pct": -10.411549879332805,
+      "sequence_ci95": [
+        -0.9420474920372277,
+        0.25741165731977894
+      ],
+      "sequence_ci975": [
+        -1.0353828147097197,
+        0.3519622146557902
+      ],
+      "sequence_improved": 16,
+      "sequence_total": 40,
+      "group_ci95": [
+        -1.0660615723883144,
+        0.8887622783519793
+      ],
+      "group_ci975": [
+        -1.2002152209003407,
+        1.1412042187708602
+      ],
+      "group_improved": 5,
+      "group_total": 8
+    }
+  ],
+  "limitations": [
+    "AP and MOT metrics inherited, not independently recomputed",
+    "no new inference or fitting",
+    "sequence prefix is a proxy, not verified camera identity",
+    "test exposed; not confirmatory"
+  ]
+}

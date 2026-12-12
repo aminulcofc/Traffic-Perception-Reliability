@@ -1,0 +1,26 @@
+{
+  "stage": "TRSR12",
+  "scope": "secondary cached replay on exposed Test40",
+  "tracker": {
+    "ultralytics_version": "8.4.131",
+    "bytetrack_source_path": "C:\\Users\\aminu\\miniconda3\\envs\\traffic-ctta\\lib\\site-packages\\ultralytics\\trackers\\byte_tracker.py",
+    "bytetrack_source_sha256": "8A0128E453B05F19693247B6B2BDEDFE33A89E9321F3C47671EB09289627932C",
+    "bytetrack_config_path": "C:\\Users\\aminu\\miniconda3\\envs\\traffic-ctta\\Lib\\site-packages\\ultralytics\\cfg\\trackers\\bytetrack.yaml",
+    "bytetrack_config_sha256": "395701D947A749179DEE3E327B1181B730C4CA98E7CAC5A2AB05280AAE573B8B",
+    "bytetrack_config": {
+      "tracker_type": "bytetrack",
+      "track_high_thresh": 0.25,
+      "track_low_thresh": 0.1,
+      "new_track_thresh": 0.25,
+      "track_buffer": 30,
+      "match_thresh": 0.8,
+      "fuse_score": true
+    }
+  },
+  "tracker_input": "all cached primary detections, no ROI filtering before tracking; stock thresholds",
+  "count": "ROI-filtered current output tracks; frozen all eligible GT",
+  "AP": "frozen evaluator, cached confidence floor .001",
+  "no_inference": true,
+  "no_fitting": true,
+  "runner_sha256": "9191c5157e7d2a5b55b52d4616a87f85fc63a60c69515e443484f89dec236a4e"
+}

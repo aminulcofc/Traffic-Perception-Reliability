@@ -1,0 +1,467 @@
+{
+  "adaptation_enabled": false,
+  "completed_utc": "2026-09-26T20:24:24.473625+00:00",
+  "ema_teacher_created": false,
+  "execution_graph": "unfused EXP-001 DetectionModel; manual bit-exact Ultralytics preprocessing; torchvision-backed Ultralytics NMS; D043 positive-area filter; frozen EXP-035 ByteTrack/evaluation",
+  "experiment_id": "EXP-036C_YOLO11s_UADETRAC_Train_UnfusedSourceOnly_Control",
+  "frozen_hashes": {
+    "checkpoint": "D870EB51EFB7815FE73F4169924134CCE5AF12BD5714F605AF519C01DD28BA4A",
+    "d042": "F54462D6DFF55E356958FDEA224F3CDBA9775CFCB6197179B965D3E32450D080",
+    "d043": "C749856FF072FAF93D75E6CAAAF7ED29095F7BCF09B88A4635FF18207295E78E",
+    "d043_policy": "1619B107F2971CCDF6C86C20B7E75B18AE874E4295060EDCFA79CBB7D010DD1F",
+    "d045": "80DA21835ED5641D9470B4047F603C496432F152576CD8A11B6561577554CD76",
+    "d048": "A5A9EFEE9B7C7E9E39E70DAC39335DAD2B950645E76FD05579FCE9E6F1715027",
+    "d050": "115CE86197321E9B12E833A9C9B55469177D48D17B3E361B3B08DE4319958E93",
+    "exp035_runner": "540D50DFF05DF34E794CD00040F9A317A1BA341F8DB4FE074C41C335E6BE3739",
+    "tracking_adapter": "A42392F2B5F9217DE61C221AA5AF760B9373A63103F2D156195C72E83976F3DB",
+    "tracking_gt": "5F276BB4F69445D367B45CA4241F9AD2FD43C16ABC57C44C6E2541D082FA46A3",
+    "tracking_metrics": "9D925FAFB071E3B88295317515BE8144289EE72957194F01241DC9DAF50704A3",
+    "unfused_inference": "66BF0C7F6BFEC1D9A81A87D5458DCA038635B9F120B0C25AB5AF2AD271E77A3E"
+  },
+  "hardware": {
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.10.11 | packaged by Anaconda, Inc. | (main, May 16 2023, 00:55:32) [MSC v.1916 64 bit (AMD64)]",
+    "torch_cuda_version": "12.8",
+    "torch_version": "2.11.0+cu128",
+    "torchvision_version": "0.26.0+cu128"
+  },
+  "held_out_test_accessed": false,
+  "optimizer_created": false,
+  "reliability_gate_used": false,
+  "run_started_utc": "2026-09-26T19:46:38.295220+00:00",
+  "sequence_state_policy": "reset source detector and both class-specific ByteTrack instances at each new sequence",
+  "split": "UA-DETRAC Train only",
+  "status": "COMPLETE",
+  "target_label_tuning": false,
+  "train_layout": {
+    "chronological_image_frames": 83791,
+    "primary_gt_count": 537504,
+    "sequence_count": 60,
+    "sequences": [
+      {
+        "image_frames": 664,
+        "primary_gt_count": 7148,
+        "sequence_name": "MVI_20011",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 664
+      },
+      {
+        "image_frames": 936,
+        "primary_gt_count": 7818,
+        "sequence_name": "MVI_20012",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 936
+      },
+      {
+        "image_frames": 437,
+        "primary_gt_count": 1657,
+        "sequence_name": "MVI_20032",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 437
+      },
+      {
+        "image_frames": 784,
+        "primary_gt_count": 4515,
+        "sequence_name": "MVI_20033",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 784
+      },
+      {
+        "image_frames": 800,
+        "primary_gt_count": 9446,
+        "sequence_name": "MVI_20034",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 800,
+        "primary_gt_count": 10396,
+        "sequence_name": "MVI_20035",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 906,
+        "primary_gt_count": 8644,
+        "sequence_name": "MVI_20051",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 906
+      },
+      {
+        "image_frames": 694,
+        "primary_gt_count": 7676,
+        "sequence_name": "MVI_20052",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 694
+      },
+      {
+        "image_frames": 800,
+        "primary_gt_count": 8221,
+        "sequence_name": "MVI_20061",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 800,
+        "primary_gt_count": 3550,
+        "sequence_name": "MVI_20062",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 800,
+        "primary_gt_count": 5560,
+        "sequence_name": "MVI_20063",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 800,
+        "primary_gt_count": 13719,
+        "sequence_name": "MVI_20064",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 1200,
+        "primary_gt_count": 15457,
+        "sequence_name": "MVI_20065",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1200
+      },
+      {
+        "image_frames": 1660,
+        "primary_gt_count": 3718,
+        "sequence_name": "MVI_39761",
+        "xml_omitted_frames": 337,
+        "xml_present_frames": 1323
+      },
+      {
+        "image_frames": 570,
+        "primary_gt_count": 3444,
+        "sequence_name": "MVI_39771",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 570
+      },
+      {
+        "image_frames": 1865,
+        "primary_gt_count": 7335,
+        "sequence_name": "MVI_39781",
+        "xml_omitted_frames": 4,
+        "xml_present_frames": 1861
+      },
+      {
+        "image_frames": 885,
+        "primary_gt_count": 4828,
+        "sequence_name": "MVI_39801",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 885
+      },
+      {
+        "image_frames": 1070,
+        "primary_gt_count": 599,
+        "sequence_name": "MVI_39811",
+        "xml_omitted_frames": 570,
+        "xml_present_frames": 500
+      },
+      {
+        "image_frames": 880,
+        "primary_gt_count": 3586,
+        "sequence_name": "MVI_39821",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 880
+      },
+      {
+        "image_frames": 1420,
+        "primary_gt_count": 4784,
+        "sequence_name": "MVI_39851",
+        "xml_omitted_frames": 134,
+        "xml_present_frames": 1286
+      },
+      {
+        "image_frames": 745,
+        "primary_gt_count": 2394,
+        "sequence_name": "MVI_39861",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 745
+      },
+      {
+        "image_frames": 1270,
+        "primary_gt_count": 3931,
+        "sequence_name": "MVI_39931",
+        "xml_omitted_frames": 188,
+        "xml_present_frames": 1082
+      },
+      {
+        "image_frames": 1645,
+        "primary_gt_count": 14355,
+        "sequence_name": "MVI_40131",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1645
+      },
+      {
+        "image_frames": 1600,
+        "primary_gt_count": 4916,
+        "sequence_name": "MVI_40141",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1600
+      },
+      {
+        "image_frames": 1750,
+        "primary_gt_count": 4855,
+        "sequence_name": "MVI_40152",
+        "xml_omitted_frames": 4,
+        "xml_present_frames": 1746
+      },
+      {
+        "image_frames": 1490,
+        "primary_gt_count": 5650,
+        "sequence_name": "MVI_40161",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1490
+      },
+      {
+        "image_frames": 1765,
+        "primary_gt_count": 10807,
+        "sequence_name": "MVI_40162",
+        "xml_omitted_frames": 39,
+        "xml_present_frames": 1726
+      },
+      {
+        "image_frames": 1150,
+        "primary_gt_count": 8781,
+        "sequence_name": "MVI_40171",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1150
+      },
+      {
+        "image_frames": 2635,
+        "primary_gt_count": 17297,
+        "sequence_name": "MVI_40172",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2635
+      },
+      {
+        "image_frames": 1700,
+        "primary_gt_count": 6611,
+        "sequence_name": "MVI_40181",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1700
+      },
+      {
+        "image_frames": 2495,
+        "primary_gt_count": 33647,
+        "sequence_name": "MVI_40191",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2495
+      },
+      {
+        "image_frames": 2195,
+        "primary_gt_count": 23919,
+        "sequence_name": "MVI_40192",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2195
+      },
+      {
+        "image_frames": 925,
+        "primary_gt_count": 10141,
+        "sequence_name": "MVI_40201",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 925
+      },
+      {
+        "image_frames": 1225,
+        "primary_gt_count": 19654,
+        "sequence_name": "MVI_40204",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1225
+      },
+      {
+        "image_frames": 1950,
+        "primary_gt_count": 5884,
+        "sequence_name": "MVI_40211",
+        "xml_omitted_frames": 27,
+        "xml_present_frames": 1923
+      },
+      {
+        "image_frames": 1690,
+        "primary_gt_count": 6988,
+        "sequence_name": "MVI_40212",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1690
+      },
+      {
+        "image_frames": 1790,
+        "primary_gt_count": 6434,
+        "sequence_name": "MVI_40213",
+        "xml_omitted_frames": 8,
+        "xml_present_frames": 1782
+      },
+      {
+        "image_frames": 2320,
+        "primary_gt_count": 18573,
+        "sequence_name": "MVI_40241",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2320
+      },
+      {
+        "image_frames": 1265,
+        "primary_gt_count": 9218,
+        "sequence_name": "MVI_40243",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1265
+      },
+      {
+        "image_frames": 1345,
+        "primary_gt_count": 8007,
+        "sequence_name": "MVI_40244",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1345
+      },
+      {
+        "image_frames": 2120,
+        "primary_gt_count": 10884,
+        "sequence_name": "MVI_40732",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2120
+      },
+      {
+        "image_frames": 1145,
+        "primary_gt_count": 7254,
+        "sequence_name": "MVI_40751",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1145
+      },
+      {
+        "image_frames": 2025,
+        "primary_gt_count": 15008,
+        "sequence_name": "MVI_40752",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2025
+      },
+      {
+        "image_frames": 1720,
+        "primary_gt_count": 31354,
+        "sequence_name": "MVI_40871",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1720
+      },
+      {
+        "image_frames": 1875,
+        "primary_gt_count": 7105,
+        "sequence_name": "MVI_40962",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1875
+      },
+      {
+        "image_frames": 1820,
+        "primary_gt_count": 10632,
+        "sequence_name": "MVI_40963",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1820
+      },
+      {
+        "image_frames": 1995,
+        "primary_gt_count": 9359,
+        "sequence_name": "MVI_40981",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1995
+      },
+      {
+        "image_frames": 1820,
+        "primary_gt_count": 4482,
+        "sequence_name": "MVI_40991",
+        "xml_omitted_frames": 153,
+        "xml_present_frames": 1667
+      },
+      {
+        "image_frames": 2160,
+        "primary_gt_count": 4926,
+        "sequence_name": "MVI_40992",
+        "xml_omitted_frames": 38,
+        "xml_present_frames": 2122
+      },
+      {
+        "image_frames": 1505,
+        "primary_gt_count": 8523,
+        "sequence_name": "MVI_41063",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1505
+      },
+      {
+        "image_frames": 1825,
+        "primary_gt_count": 9143,
+        "sequence_name": "MVI_41073",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1825
+      },
+      {
+        "image_frames": 2055,
+        "primary_gt_count": 13905,
+        "sequence_name": "MVI_63521",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2055
+      },
+      {
+        "image_frames": 985,
+        "primary_gt_count": 3258,
+        "sequence_name": "MVI_63525",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 985
+      },
+      {
+        "image_frames": 1160,
+        "primary_gt_count": 1645,
+        "sequence_name": "MVI_63544",
+        "xml_omitted_frames": 204,
+        "xml_present_frames": 956
+      },
+      {
+        "image_frames": 1150,
+        "primary_gt_count": 5482,
+        "sequence_name": "MVI_63552",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1150
+      },
+      {
+        "image_frames": 1405,
+        "primary_gt_count": 9375,
+        "sequence_name": "MVI_63553",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1405
+      },
+      {
+        "image_frames": 1445,
+        "primary_gt_count": 8359,
+        "sequence_name": "MVI_63554",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1445
+      },
+      {
+        "image_frames": 1285,
+        "primary_gt_count": 8578,
+        "sequence_name": "MVI_63561",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1285
+      },
+      {
+        "image_frames": 1185,
+        "primary_gt_count": 5716,
+        "sequence_name": "MVI_63562",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1185
+      },
+      {
+        "image_frames": 1390,
+        "primary_gt_count": 8353,
+        "sequence_name": "MVI_63563",
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1390
+      }
+    ],
+    "xml_omitted_frames": 1706,
+    "xml_present_frames": 82085
+  }
+}

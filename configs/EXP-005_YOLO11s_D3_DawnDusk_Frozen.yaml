@@ -1,0 +1,17 @@
+﻿mode: val
+
+model: C:/Users/aminu/traffic-ctta-thesis/experiments/EXP-001_YOLO11s_D0_ClearDay_Train/weights/best.pt
+data: configs/bdd100k_D3_ClearDawnDusk.yaml
+
+imgsz: 640
+batch: 8
+device: 0
+workers: 2
+
+split: val
+plots: true
+save_json: false
+
+project: C:/Users/aminu/traffic-ctta-thesis/experiments
+name: EXP-005_YOLO11s_D3_DawnDusk_Frozen
+exist_ok: false

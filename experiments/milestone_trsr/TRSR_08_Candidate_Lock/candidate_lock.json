@@ -1,0 +1,25 @@
+{
+  "status": "CANDIDATE_LOCKED_TEST_NOT_AUTHORIZED",
+  "stage": "TRSR08",
+  "development_fit": true,
+  "independent_test_access": false,
+  "primary": "class_monotone",
+  "dependencies": {
+    "TRSR06_archive": "94987c663178bbff3bb73b9184b195c4b6af1219d390b6b2514a82a4b6097872",
+    "TRSR07_archive": "71b3e7be42c8809e6d6f88f06bca0d102a3387613377155f07de1d81a88bddcf",
+    "roi_extractor": "56beecc01acbc5db658b83f3e7e256a064a673ac6d414cbec4e94d240e126690",
+    "static_regions_development": "7f908d99abe4d529b8ae0aafcb324f10b612f43071c38b05ae314abef02e5ffa"
+  },
+  "files": {
+    "hgb.joblib": "83325f67921a2dc10a42990af765fe6d74d51301a3acbe74ab025edd33082e3f",
+    "fit_summary.json": "a2782be325e5be9dc953e365a23522ad85dc030f6760cd6a71cdc472097ddbdc",
+    "VALIDATION_PROTOCOL.md": "b05a666dada67fd3e040ef928bd6903cad83ee9dc380e81520e90e2a29b6eac5",
+    "weights.json": "99c871424d714b1bcb8892307b54b987f15c398dc7635be045907051f8fb8aa9"
+  },
+  "fit_runner_sha256": "aa4ace8c46f1a8cacecb9b2fcc6a98574c89ffa566c552f22fe8b5cbc33977fa",
+  "pending": [
+    "test access history and lawful availability",
+    "development-only probability and matched-feature controls",
+    "test runner parity and explicit approval"
+  ]
+}

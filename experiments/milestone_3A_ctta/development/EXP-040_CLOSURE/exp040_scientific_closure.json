@@ -1,0 +1,106 @@
+{
+  "artifact_accounting": {
+    "csv_files": 1,
+    "expected_structure": "60 sequence summaries + 60 diagnostic JSON traces + run_metadata.json + final_metrics.json + 60 detection NPZ + 60 tracking NPZ + sequence_summary.csv",
+    "json_files": 122,
+    "npz_files": 120
+  },
+  "artifact_sha256": {
+    "final_metrics_json": "D341D0ACCB8D0D2CF82AA450BC39FAF34810C7DE5C148B479786E7218E4D08BF",
+    "run_metadata_json": "C4E27972AB8F3182F3C638DE4F3379CDF610618184E7B87144C30AA4566CE580",
+    "runner_run_exp040_py": "185FCFB90EB69F66CC05596886A3A12125EF4E7F9E4C94A0561214E438DD0DFD",
+    "sequence_summary_csv": "61F83A34FA82AED5D262F623F653F44F6D2DF1364C5F2CEAD5F561DE3B01753C"
+  },
+  "chronological_image_frames": 83791,
+  "claim_boundary": {
+    "not_yet_supported": [
+      "Conflicting-gradient updates causally reduce detection or tracking performance.",
+      "Skipping conflicting updates improves mAP, HOTA, IDF1, MOTA, or other downstream metrics.",
+      "Gradient conflict is sufficient by itself to define the final adaptation gate.",
+      "The findings generalize to the sealed UA-DETRAC Test split."
+    ],
+    "supported": [
+      "Gradient conflict between M2 and temporal objectives is frequent.",
+      "Temporal gradients frequently dominate M2 gradients in raw norm.",
+      "The existing projection and norm-bound safeguards materially constrain optimization.",
+      "Static reliability acceptance does not imply homogeneous gradient geometry."
+    ]
+  },
+  "closed_utc": "2026-10-05T17:05:58.083493+00:00",
+  "closure_purpose": "Freeze the completed observational diagnostic derivative of EXP-037 before M3B publication-method development.",
+  "closure_status": "SCIENTIFICALLY_CLOSED",
+  "diagnostic_population": {
+    "accepted_fraction": 0.604874,
+    "accepted_frames": 50683,
+    "diagnostic_files": 60,
+    "ema_update_frames": 50683,
+    "forbidden_gradient_frames": 0,
+    "norm_bound_applied_frames": 45628,
+    "optimizer_step_frames": 50683,
+    "projection_applied_frames": 24215,
+    "strict_t1_pair_fraction": 0.985774,
+    "strict_t1_pair_frames": 82599,
+    "strict_t1_pair_max": 70,
+    "strict_t1_pair_total": 1649708,
+    "temporal_objective_active_frames": 50643,
+    "total_frames": 83791
+  },
+  "evaluated_xml_present_frames": 82085,
+  "experiment_id": "EXP-040",
+  "freeze_policy": {
+    "access_sealed_test": false,
+    "additional_exp040_execution": "STOP",
+    "future_use": "Read-only analysis and publication reporting only.",
+    "modify_completed_results": false,
+    "retune_using_target_labels": false
+  },
+  "gradient_geometry_findings": {
+    "auxiliary_to_m2_gradient_norm_ratio_median": 1.0,
+    "cosine_similarity": {
+      "conflict_median": -0.17550941764765474,
+      "median": 0.013290752273594745,
+      "nonconflict_median": 0.19385847847966575,
+      "p05": -0.47672506135474396,
+      "p25": -0.1654349756900893,
+      "p75": 0.20460233666650113,
+      "p95": 0.5231838754220701
+    },
+    "negative_pre_projection_dot_fraction": 0.478151,
+    "negative_pre_projection_dot_frames": 24215,
+    "positive_pre_projection_dot_fraction": 0.521849,
+    "positive_pre_projection_dot_frames": 26428,
+    "post_projection_negative_dot_count_below_minus_1e_minus_10": 36,
+    "temporal_to_m2_gradient_norm_ratio": {
+      "median": 3.4811483825214693,
+      "p05": 0.6955006059383727,
+      "p25": 1.8810808328757505,
+      "p75": 6.367689341651607,
+      "p95": 15.815253473897924
+    },
+    "temporal_update_frames": 50643,
+    "zero_pre_projection_dot_frames": 0
+  },
+  "held_out_test_accessed": false,
+  "next_research_stage": {
+    "before_M4": true,
+    "objective": "Establish whether causal, pre-update temporal/uncertainty/update-geometry evidence can identify useful versus harmful adaptation updates, then test one prospectively defined update-quality mechanism under controlled evaluation.",
+    "sealed_test_policy": "Do not access the held-out Test split during M3B method development or selection.",
+    "stage": "M3B"
+  },
+  "provenance_note": "The inherited console labels EXP037_PREFLIGHT=PASS and EXP037_COMPLETE=PASS are human-readable naming artifacts inherited from the frozen EXP-037 runner. They do not change EXP-040 experiment identity, output root, metadata identity, scientific logic, or results and are preserved rather than modifying the completed experiment retrospectively.",
+  "publication_relevant_findings": [
+    "Strict temporal evidence is available on 98.58% of chronological frames, so temporal reasoning is broadly applicable in the evaluated UA-DETRAC Train stream.",
+    "Among temporal adaptation updates, M2 and temporal gradients have a negative pre-projection dot product on 47.82% of frames, demonstrating substantial objective conflict.",
+    "The median M2-temporal cosine similarity is approximately 0.0133, indicating no strong universal alignment between the two adaptation objectives.",
+    "The raw temporal gradient is substantially larger than the M2 gradient on many updates: median temporal/M2 norm ratio is 3.48x, P75 is 6.37x, and P95 is 15.82x.",
+    "Conflict projection and norm bounding are operationally important rather than cosmetic: projection is triggered on 24,215 temporal-update frames and norm bounding on 45,628 frames.",
+    "No forbidden-gradient frames were observed, supporting the integrity of the intended parameter-efficient adaptation boundary.",
+    "Together with EXP-039, these observations motivate testing update-quality-aware adaptation rather than relying on static reliability alone for adaptation timing."
+  ],
+  "scientific_role": "Observational diagnostic experiment; not a newly selected adaptation method and not evidence by itself of causal performance benefit from gradient-based gating.",
+  "sequence_count": 60,
+  "split": "UA-DETRAC Train only",
+  "status": "COMPLETE",
+  "target_label_tuning": false,
+  "xml_omitted_frames": 1706
+}

@@ -1,0 +1,616 @@
+{
+  "checkpoint": {
+    "checkpoint_sha256": "D870EB51EFB7815FE73F4169924134CCE5AF12BD5714F605AF519C01DD28BA4A",
+    "path": "C:\\Users\\aminu\\traffic-ctta-thesis\\experiments\\EXP-001_YOLO11s_D0_ClearDay_Train\\weights\\best.pt",
+    "ultralytics_version": "8.4.131"
+  },
+  "evaluator_provenance": {
+    "ap_integration": "installed Ultralytics 8.4.131 101-point interpolated precision envelope",
+    "ap_primitive": "ultralytics.utils.metrics.ap_per_class",
+    "evaluation_iou_thresholds": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "inference": {
+      "agnostic_nms": false,
+      "conf": 0.001,
+      "imgsz": 640,
+      "max_det": 1000,
+      "nms_iou": 0.7
+    },
+    "iou_primitive": "ultralytics.utils.metrics.box_iou",
+    "matching_primitive": "ultralytics.models.yolo.detect.val.DetectionValidator.match_predictions",
+    "matching_rule": "class-aware one-to-one; IoU >= threshold",
+    "matching_use_scipy": false,
+    "protocol_name": "UA-DETRAC Thesis Sequential Evaluation Protocol",
+    "source_checkpoint_sha256": "D870EB51EFB7815FE73F4169924134CCE5AF12BD5714F605AF519C01DD28BA4A",
+    "ultralytics_version": "8.4.131"
+  },
+  "experiment_id": "EXP-034_YOLO11s_UADETRAC_Train_SourceOnly_Sequential",
+  "governance": {
+    "decision_log_path": "C:\\Users\\aminu\\traffic-ctta-thesis\\docs\\project_management\\DECISION_LOG.md",
+    "decision_log_sha256": "FD05E976D67CA7CDDB557899E0F41AD437AF432D88163193D10BAB0A853B094A",
+    "protocol_path": "C:\\Users\\aminu\\traffic-ctta-thesis\\docs\\project_management\\UA-DETRAC-D042.md",
+    "protocol_sha256": "F54462D6DFF55E356958FDEA224F3CDBA9775CFCB6197179B965D3E32450D080"
+  },
+  "hardware": {
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.10.11 | packaged by Anaconda, Inc. | (main, May 16 2023, 00:55:32) [MSC v.1916 64 bit (AMD64)]",
+    "torch_cuda_version": "12.8",
+    "torch_version": "2.11.0+cu128"
+  },
+  "held_out_test_accessed": false,
+  "module_sha256": {
+    "annotations.py": "34736F226F3187B5B8B8045A51BA87AFECEFFCD75E71476A1CAF234AB3B8351E",
+    "evaluator.py": "F5D6EA335E0E6AD2656736484B1307A9DB6B56513B42CE1BCB09D1407AC6C57F",
+    "geometry.py": "95CB1572BF4C0E6E8F957CF38E3A2D250501BE1671A80ED5AF63B3A8C0E95F33",
+    "inference.py": "9235899025EBABE2BCAC326D67FE4FFD3638B3295257CE0902930BD5C432BBBD",
+    "metrics.py": "2844BA86E0878E4C4A9A5511FD28724F3E5264AB5BC6F13F2288E155CA0F062B",
+    "provenance.py": "2F9121380254C303FBF5DE9EEF8EC925E8DD18F187B557128EEAFD7E38BBF017",
+    "taxonomy.py": "F0642659A3970B547716214E2642A88158356141E7F9C3A14C8B39DE4C6984EC"
+  },
+  "run_started_utc": "2026-09-26T14:45:43.567813+00:00",
+  "split": "UA-DETRAC Train only",
+  "status": "RUN_STARTED",
+  "train_layout": {
+    "invalid_ignored_regions": 0,
+    "primary_gt_count": 537504,
+    "sequence_count": 60,
+    "sequences": [
+      {
+        "image_frames": 664,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 7148,
+        "sequence_name": "MVI_20011",
+        "valid_ignored_regions": 7,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 664
+      },
+      {
+        "image_frames": 936,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 7818,
+        "sequence_name": "MVI_20012",
+        "valid_ignored_regions": 6,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 936
+      },
+      {
+        "image_frames": 437,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 1657,
+        "sequence_name": "MVI_20032",
+        "valid_ignored_regions": 5,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 437
+      },
+      {
+        "image_frames": 784,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 4515,
+        "sequence_name": "MVI_20033",
+        "valid_ignored_regions": 5,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 784
+      },
+      {
+        "image_frames": 800,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 9446,
+        "sequence_name": "MVI_20034",
+        "valid_ignored_regions": 5,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 800,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 10396,
+        "sequence_name": "MVI_20035",
+        "valid_ignored_regions": 7,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 906,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 8644,
+        "sequence_name": "MVI_20051",
+        "valid_ignored_regions": 5,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 906
+      },
+      {
+        "image_frames": 694,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 7676,
+        "sequence_name": "MVI_20052",
+        "valid_ignored_regions": 6,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 694
+      },
+      {
+        "image_frames": 800,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 8221,
+        "sequence_name": "MVI_20061",
+        "valid_ignored_regions": 6,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 800,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 3550,
+        "sequence_name": "MVI_20062",
+        "valid_ignored_regions": 6,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 800,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 5560,
+        "sequence_name": "MVI_20063",
+        "valid_ignored_regions": 6,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 800,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 13719,
+        "sequence_name": "MVI_20064",
+        "valid_ignored_regions": 9,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 800
+      },
+      {
+        "image_frames": 1200,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 15457,
+        "sequence_name": "MVI_20065",
+        "valid_ignored_regions": 6,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1200
+      },
+      {
+        "image_frames": 1660,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 3718,
+        "sequence_name": "MVI_39761",
+        "valid_ignored_regions": 6,
+        "xml_omitted_frames": 337,
+        "xml_present_frames": 1323
+      },
+      {
+        "image_frames": 570,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 3444,
+        "sequence_name": "MVI_39771",
+        "valid_ignored_regions": 5,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 570
+      },
+      {
+        "image_frames": 1865,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 7335,
+        "sequence_name": "MVI_39781",
+        "valid_ignored_regions": 5,
+        "xml_omitted_frames": 4,
+        "xml_present_frames": 1861
+      },
+      {
+        "image_frames": 885,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 4828,
+        "sequence_name": "MVI_39801",
+        "valid_ignored_regions": 7,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 885
+      },
+      {
+        "image_frames": 1070,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 599,
+        "sequence_name": "MVI_39811",
+        "valid_ignored_regions": 5,
+        "xml_omitted_frames": 570,
+        "xml_present_frames": 500
+      },
+      {
+        "image_frames": 880,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 3586,
+        "sequence_name": "MVI_39821",
+        "valid_ignored_regions": 10,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 880
+      },
+      {
+        "image_frames": 1420,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 4784,
+        "sequence_name": "MVI_39851",
+        "valid_ignored_regions": 4,
+        "xml_omitted_frames": 134,
+        "xml_present_frames": 1286
+      },
+      {
+        "image_frames": 745,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 2394,
+        "sequence_name": "MVI_39861",
+        "valid_ignored_regions": 4,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 745
+      },
+      {
+        "image_frames": 1270,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 3931,
+        "sequence_name": "MVI_39931",
+        "valid_ignored_regions": 2,
+        "xml_omitted_frames": 188,
+        "xml_present_frames": 1082
+      },
+      {
+        "image_frames": 1645,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 14355,
+        "sequence_name": "MVI_40131",
+        "valid_ignored_regions": 6,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1645
+      },
+      {
+        "image_frames": 1600,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 4916,
+        "sequence_name": "MVI_40141",
+        "valid_ignored_regions": 7,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1600
+      },
+      {
+        "image_frames": 1750,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 4855,
+        "sequence_name": "MVI_40152",
+        "valid_ignored_regions": 6,
+        "xml_omitted_frames": 4,
+        "xml_present_frames": 1746
+      },
+      {
+        "image_frames": 1490,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 5650,
+        "sequence_name": "MVI_40161",
+        "valid_ignored_regions": 5,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1490
+      },
+      {
+        "image_frames": 1765,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 10807,
+        "sequence_name": "MVI_40162",
+        "valid_ignored_regions": 8,
+        "xml_omitted_frames": 39,
+        "xml_present_frames": 1726
+      },
+      {
+        "image_frames": 1150,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 8781,
+        "sequence_name": "MVI_40171",
+        "valid_ignored_regions": 1,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1150
+      },
+      {
+        "image_frames": 2635,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 17297,
+        "sequence_name": "MVI_40172",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2635
+      },
+      {
+        "image_frames": 1700,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 6611,
+        "sequence_name": "MVI_40181",
+        "valid_ignored_regions": 0,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1700
+      },
+      {
+        "image_frames": 2495,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 33647,
+        "sequence_name": "MVI_40191",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2495
+      },
+      {
+        "image_frames": 2195,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 23919,
+        "sequence_name": "MVI_40192",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2195
+      },
+      {
+        "image_frames": 925,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 10141,
+        "sequence_name": "MVI_40201",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 925
+      },
+      {
+        "image_frames": 1225,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 19654,
+        "sequence_name": "MVI_40204",
+        "valid_ignored_regions": 2,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1225
+      },
+      {
+        "image_frames": 1950,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 5884,
+        "sequence_name": "MVI_40211",
+        "valid_ignored_regions": 0,
+        "xml_omitted_frames": 27,
+        "xml_present_frames": 1923
+      },
+      {
+        "image_frames": 1690,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 6988,
+        "sequence_name": "MVI_40212",
+        "valid_ignored_regions": 0,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1690
+      },
+      {
+        "image_frames": 1790,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 6434,
+        "sequence_name": "MVI_40213",
+        "valid_ignored_regions": 0,
+        "xml_omitted_frames": 8,
+        "xml_present_frames": 1782
+      },
+      {
+        "image_frames": 2320,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 18573,
+        "sequence_name": "MVI_40241",
+        "valid_ignored_regions": 2,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2320
+      },
+      {
+        "image_frames": 1265,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 9218,
+        "sequence_name": "MVI_40243",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1265
+      },
+      {
+        "image_frames": 1345,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 8007,
+        "sequence_name": "MVI_40244",
+        "valid_ignored_regions": 4,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1345
+      },
+      {
+        "image_frames": 2120,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 10884,
+        "sequence_name": "MVI_40732",
+        "valid_ignored_regions": 0,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2120
+      },
+      {
+        "image_frames": 1145,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 7254,
+        "sequence_name": "MVI_40751",
+        "valid_ignored_regions": 1,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1145
+      },
+      {
+        "image_frames": 2025,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 15008,
+        "sequence_name": "MVI_40752",
+        "valid_ignored_regions": 5,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2025
+      },
+      {
+        "image_frames": 1720,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 31354,
+        "sequence_name": "MVI_40871",
+        "valid_ignored_regions": 5,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1720
+      },
+      {
+        "image_frames": 1875,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 7105,
+        "sequence_name": "MVI_40962",
+        "valid_ignored_regions": 5,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1875
+      },
+      {
+        "image_frames": 1820,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 10632,
+        "sequence_name": "MVI_40963",
+        "valid_ignored_regions": 2,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1820
+      },
+      {
+        "image_frames": 1995,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 9359,
+        "sequence_name": "MVI_40981",
+        "valid_ignored_regions": 2,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1995
+      },
+      {
+        "image_frames": 1820,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 4482,
+        "sequence_name": "MVI_40991",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 153,
+        "xml_present_frames": 1667
+      },
+      {
+        "image_frames": 2160,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 4926,
+        "sequence_name": "MVI_40992",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 38,
+        "xml_present_frames": 2122
+      },
+      {
+        "image_frames": 1505,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 8523,
+        "sequence_name": "MVI_41063",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1505
+      },
+      {
+        "image_frames": 1825,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 9143,
+        "sequence_name": "MVI_41073",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1825
+      },
+      {
+        "image_frames": 2055,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 13905,
+        "sequence_name": "MVI_63521",
+        "valid_ignored_regions": 2,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 2055
+      },
+      {
+        "image_frames": 985,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 3258,
+        "sequence_name": "MVI_63525",
+        "valid_ignored_regions": 2,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 985
+      },
+      {
+        "image_frames": 1160,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 1645,
+        "sequence_name": "MVI_63544",
+        "valid_ignored_regions": 9,
+        "xml_omitted_frames": 204,
+        "xml_present_frames": 956
+      },
+      {
+        "image_frames": 1150,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 5482,
+        "sequence_name": "MVI_63552",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1150
+      },
+      {
+        "image_frames": 1405,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 9375,
+        "sequence_name": "MVI_63553",
+        "valid_ignored_regions": 2,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1405
+      },
+      {
+        "image_frames": 1445,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 8359,
+        "sequence_name": "MVI_63554",
+        "valid_ignored_regions": 1,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1445
+      },
+      {
+        "image_frames": 1285,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 8578,
+        "sequence_name": "MVI_63561",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1285
+      },
+      {
+        "image_frames": 1185,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 5716,
+        "sequence_name": "MVI_63562",
+        "valid_ignored_regions": 4,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1185
+      },
+      {
+        "image_frames": 1390,
+        "invalid_ignored_regions": 0,
+        "primary_gt_count": 8353,
+        "sequence_name": "MVI_63563",
+        "valid_ignored_regions": 3,
+        "xml_omitted_frames": 0,
+        "xml_present_frames": 1390
+      }
+    ],
+    "total_image_frames": 83791,
+    "valid_ignored_regions": 244,
+    "xml_omitted_frames": 1706,
+    "xml_present_frames": 82085
+  }
+}

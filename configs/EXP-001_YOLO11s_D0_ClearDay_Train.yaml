@@ -1,0 +1,26 @@
+﻿model: models/yolo11s.pt
+data: configs/bdd100k_D0_ClearDay.yaml
+
+epochs: 100
+imgsz: 640
+batch: 8
+device: 0
+workers: 2
+
+seed: 42
+deterministic: true
+
+optimizer: auto
+patience: 20
+
+pretrained: true
+amp: true
+cache: false
+
+project: C:/Users/aminu/traffic-ctta-thesis/experiments
+name: EXP-001_YOLO11s_D0_ClearDay_Train
+exist_ok: false
+
+plots: true
+save: true
+save_period: -1

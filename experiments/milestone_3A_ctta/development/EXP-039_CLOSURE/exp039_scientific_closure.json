@@ -1,0 +1,215 @@
+{
+  "experiment": "EXP-039",
+  "status": "SCIENTIFICALLY_CLOSED",
+  "purpose": "Matched-budget reliability-independent random adaptation timing control for frozen EXP-037 reliability-guided CTTA.",
+  "causal_question": "Does the reliability-guided update timing used by EXP-037 provide a practically meaningful advantage over matched-budget random update timing under the same sequential UA-DETRAC Train protocol?",
+  "protocol": {
+    "dataset_split": "UA-DETRAC Train only",
+    "sealed_test_accessed": false,
+    "sequence_count": 60,
+    "chronological_image_frames": 83791,
+    "evaluated_xml_present_frames": 82085,
+    "matched_update_budget": 50683,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "strict_t_minus_1_memory": true,
+    "same_frame_reprediction": false,
+    "cross_sequence_carryover": false,
+    "source_reset_each_sequence": true,
+    "tracker_reset_each_sequence": true,
+    "target_label_tuning": false
+  },
+  "run_topology": {
+    "seed42": {
+      "batch_root": "experiments\\milestone_3A_ctta\\development\\EXP-039_BATCH_seed42",
+      "batch_sequences": 58,
+      "real_pilot_root": "experiments\\milestone_3A_ctta\\development\\EXP-039_REAL_PILOT_seed42",
+      "real_pilot_sequence": "MVI_20032",
+      "zero_update_pilot_root": "experiments\\milestone_3A_ctta\\development\\EXP-039_ZERO_UPDATE_PILOT_seed42",
+      "zero_update_pilot_sequence": "MVI_39851",
+      "total_sequences": 60
+    },
+    "seed43": {
+      "batch_root": "experiments\\milestone_3A_ctta\\development\\EXP-039_BATCH_seed43",
+      "total_sequences": 60
+    },
+    "seed44": {
+      "batch_root": "experiments\\milestone_3A_ctta\\development\\EXP-039_BATCH_seed44",
+      "total_sequences": 60
+    }
+  },
+  "schedule_provenance": {
+    "42": {
+      "path": "experiments\\milestone_3A_ctta\\development\\EXP-039_PREP_schedules\\schedule_seed_42.json",
+      "sha256": "01644267169C50A8638F7033F5BEAB5D17CD9C0627B9309ACEC27CC40C5804A9"
+    },
+    "43": {
+      "path": "experiments\\milestone_3A_ctta\\development\\EXP-039_PREP_schedules\\schedule_seed_43.json",
+      "sha256": "07E37AD2DBD5DD5ABFCAD4168EA38971DF6E1F34B8FFFC665D2EEF75F63550D8"
+    },
+    "44": {
+      "path": "experiments\\milestone_3A_ctta\\development\\EXP-039_PREP_schedules\\schedule_seed_44.json",
+      "sha256": "58441E40C458087480AF8660E215E652FF496CC66070F6CB637B8D65D5A2F8BD"
+    }
+  },
+  "code_provenance": {
+    "multiseed_launcher": {
+      "path": "scripts/run_exp039/exp039_multiseed_replication_launcher_draft.py",
+      "sha256": "000256D76A96B03E8445E2542FA28D694B0F522ACE54588DA0C7EB9C3BED6788"
+    },
+    "transactional_orchestrator_v6": {
+      "path": "scripts/run_exp039/exp039_transactional_orchestrator_v6_draft.py",
+      "sha256": "C7D0E4460D3A4B1EFDF175C093D972404C8EB1BF6D9E260F6B92DADAD7897551"
+    },
+    "exp037_runner": {
+      "path": "scripts/run_exp037/run_exp037.py",
+      "sha256": "83AF5E275F4E922ADE7AA77B88FD3CED5BA20AF53255E5F07DEC202AED905BF5"
+    },
+    "exp035_runner": {
+      "path": "scripts/run_exp035/run_exp035.py",
+      "sha256": "540D50DFF05DF34E794CD00040F9A317A1BA341F8DB4FE074C41C335E6BE3739"
+    },
+    "tracking_metrics": {
+      "path": "scripts/run_exp035/tracking_metrics.py",
+      "sha256": "9D925FAFB071E3B88295317515BE8144289EE72957194F01241DC9DAF50704A3"
+    }
+  },
+  "reference_provenance": {
+    "path": "experiments\\milestone_3A_ctta\\development\\EXP-037\\final_metrics.json",
+    "sha256": "8DECE553593CDE62436984B77D4DCC9FB2029347A0CF19F06A34E71BC36BF563",
+    "canonical_tracking_reproduction": "PASS"
+  },
+  "detection": {
+    "delta_definition": "EXP039 mean minus EXP037",
+    "overall": {
+      "mAP50": {
+        "exp037": 0.588411613454261,
+        "exp039_seed42": 0.588714336025638,
+        "exp039_seed43": 0.588551817566934,
+        "exp039_seed44": 0.588466173006588,
+        "exp039_mean": 0.58857744219972,
+        "seed_sd": 0.000126050336613,
+        "mean_delta": 0.000165828745458
+      },
+      "mAP70": {
+        "exp037": 0.478027591671409,
+        "exp039_seed42": 0.478384561461675,
+        "exp039_seed43": 0.47821670110817,
+        "exp039_seed44": 0.478200473130864,
+        "exp039_mean": 0.47826724523357,
+        "seed_sd": 0.000101922322602,
+        "mean_delta": 0.000239653562161
+      },
+      "mAP75": {
+        "exp037": 0.382379299565569,
+        "exp039_seed42": 0.38260796724264,
+        "exp039_seed43": 0.382501682276025,
+        "exp039_seed44": 0.382583116363289,
+        "exp039_mean": 0.382564255293985,
+        "seed_sd": 5.5596119321e-05,
+        "mean_delta": 0.000184955728416
+      },
+      "mAP50_95": {
+        "exp037": 0.348788576150557,
+        "exp039_seed42": 0.348835231982174,
+        "exp039_seed43": 0.348744639865677,
+        "exp039_seed44": 0.348720352690407,
+        "exp039_mean": 0.348766741512753,
+        "seed_sd": 6.054481829e-05,
+        "mean_delta": -2.1834637804e-05
+      }
+    }
+  },
+  "tracking": {
+    "delta_definition": "EXP039 mean minus EXP037",
+    "overall": {
+      "HOTA": {
+        "exp037": 0.491397959982963,
+        "exp039_seed42": 0.491851282413787,
+        "exp039_seed43": 0.491495997357946,
+        "exp039_seed44": 0.491375785482167,
+        "exp039_mean": 0.491574355084633,
+        "seed_sd": 0.000247243367947,
+        "mean_delta": 0.000176395101671
+      },
+      "DetA": {
+        "exp037": 0.407961471925208,
+        "exp039_seed42": 0.4080018133208,
+        "exp039_seed43": 0.408151153085765,
+        "exp039_seed44": 0.408004457877999,
+        "exp039_mean": 0.408052474761521,
+        "seed_sd": 8.5468164701e-05,
+        "mean_delta": 9.1002836313e-05
+      },
+      "AssA": {
+        "exp037": 0.596270769140494,
+        "exp039_seed42": 0.597338101460388,
+        "exp039_seed43": 0.59624126498363,
+        "exp039_seed44": 0.596187648626233,
+        "exp039_mean": 0.596589005023417,
+        "seed_sd": 0.000649290214278,
+        "mean_delta": 0.000318235882923
+      },
+      "IDF1": {
+        "exp037": 0.628355453860215,
+        "exp039_seed42": 0.629230657579143,
+        "exp039_seed43": 0.628753384474513,
+        "exp039_seed44": 0.628750485970894,
+        "exp039_mean": 0.628911509341517,
+        "seed_sd": 0.000276394280903,
+        "mean_delta": 0.000556055481301
+      },
+      "MOTA": {
+        "exp037": 0.291454812581248,
+        "exp039_seed42": 0.29242017491904,
+        "exp039_seed43": 0.292593247848127,
+        "exp039_seed44": 0.292272101413044,
+        "exp039_mean": 0.29242850806007,
+        "seed_sd": 0.000160735307637,
+        "mean_delta": 0.000973695478822
+      },
+      "MOTP": {
+        "exp037": 0.785268745464861,
+        "exp039_seed42": 0.785298867657357,
+        "exp039_seed43": 0.785265788634859,
+        "exp039_seed44": 0.785305711026096,
+        "exp039_mean": 0.785290122439437,
+        "seed_sd": 2.1349671142e-05,
+        "mean_delta": 2.1376974576e-05
+      },
+      "IDSW": {
+        "exp037": 1582,
+        "exp039_seed42": 1563,
+        "exp039_seed43": 1576,
+        "exp039_seed44": 1585,
+        "exp039_mean": 1574.666666666667,
+        "seed_sd": 11.060440015358,
+        "mean_delta": -7.333333333333
+      }
+    }
+  },
+  "scientific_interpretation": {
+    "primary_finding": "Across three matched-budget random schedules, EXP-037 reliability-guided update timing did not show a practically meaningful advantage in the validated detection or aggregate tracking metrics.",
+    "detection_pattern": "All reported overall detection mean changes were below 0.1 percent relative magnitude.",
+    "tracking_pattern": "Most aggregate tracking mean changes were below 0.1 percent relative magnitude; MOTA and IDSW remained below 0.5 percent relative magnitude.",
+    "bus_caution": "Bus association metrics showed appreciable seed-to-seed variability, including a favorable seed42 effect that did not replicate in seeds43 and 44.",
+    "supported_claim": "No practically meaningful advantage was observed for the EXP-037 reliability-guided timing rule over the three matched-budget random schedules.",
+    "unsupported_claims": [
+      "Formal statistical equivalence.",
+      "Proof that reliability is universally useless for CTTA.",
+      "Superiority of random scheduling.",
+      "Generalization to the sealed Test split."
+    ],
+    "formal_equivalence_test": false
+  },
+  "research_decision": {
+    "exp039_additional_execution": "STOP",
+    "additional_random_seeds_planned": false,
+    "reliability_threshold_retuning": false,
+    "next_stage": "M3B",
+    "next_stage_goal": "Develop a stronger causal/selective CTTA mechanism using richer uncertainty and temporal evidence rather than static single-frame reliability alone."
+  }
+}

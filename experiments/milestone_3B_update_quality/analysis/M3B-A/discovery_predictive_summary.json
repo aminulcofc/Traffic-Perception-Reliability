@@ -1,0 +1,140 @@
+{
+  "status": "M3B_A_DISCOVERY_ANALYSIS_COMPLETE",
+  "discovery_sequence_count": 38,
+  "continuous_predictors": {
+    "reliability": {
+      "eligible_sequences": 36,
+      "median_sequence_spearman_rho": 0.004569732926151734,
+      "bootstrap_95_ci": [
+        -0.007143276045916343,
+        0.0144756558083764
+      ],
+      "sequence_direction_counts": {
+        "positive": 20,
+        "negative": 16,
+        "zero": 0
+      },
+      "wilcoxon_raw_p": 0.5496823404100724,
+      "holm_adjusted_p": 1.0
+    },
+    "strict_t1_pair_count": {
+      "eligible_sequences": 36,
+      "median_sequence_spearman_rho": 0.012804137447769207,
+      "bootstrap_95_ci": [
+        0.004135947958173507,
+        0.020297804354203988
+      ],
+      "sequence_direction_counts": {
+        "positive": 26,
+        "negative": 10,
+        "zero": 0
+      },
+      "wilcoxon_raw_p": 0.03775702390703373,
+      "holm_adjusted_p": 0.2642991673492361
+    },
+    "temporal_loss": {
+      "eligible_sequences": 36,
+      "median_sequence_spearman_rho": -0.005655115727401244,
+      "bootstrap_95_ci": [
+        -0.01781264355326061,
+        0.0012105099636121359
+      ],
+      "sequence_direction_counts": {
+        "positive": 15,
+        "negative": 21,
+        "zero": 0
+      },
+      "wilcoxon_raw_p": 0.11515166956814937,
+      "holm_adjusted_p": 0.6909100174088962
+    },
+    "gradient_cosine": {
+      "eligible_sequences": 36,
+      "median_sequence_spearman_rho": -0.0033409116662113506,
+      "bootstrap_95_ci": [
+        -0.017796419077397332,
+        0.009685748304836097
+      ],
+      "sequence_direction_counts": {
+        "positive": 17,
+        "negative": 19,
+        "zero": 0
+      },
+      "wilcoxon_raw_p": 0.6357367984892335,
+      "holm_adjusted_p": 1.0
+    },
+    "temporal_m2_norm_ratio": {
+      "eligible_sequences": 36,
+      "median_sequence_spearman_rho": -0.0010479851246719839,
+      "bootstrap_95_ci": [
+        -0.010164146778826662,
+        0.010247952519876638
+      ],
+      "sequence_direction_counts": {
+        "positive": 18,
+        "negative": 18,
+        "zero": 0
+      },
+      "wilcoxon_raw_p": 0.7268787069479004,
+      "holm_adjusted_p": 1.0
+    }
+  },
+  "binary_contrasts": {
+    "gradient_conflict_minus_aligned": {
+      "definition": "conflict minus aligned_or_zero",
+      "eligible_sequences": 37,
+      "median_sequence_mean_utility_difference": -6.0081250997537556e-05,
+      "utility_bootstrap_95_ci": [
+        -0.001605590811153662,
+        0.0007958503091207193
+      ],
+      "utility_direction_counts": {
+        "positive": 17,
+        "negative": 19,
+        "zero": 1
+      },
+      "median_sequence_harm_rate_difference": 0.012694180384882903,
+      "harm_rate_bootstrap_95_ci": [
+        -0.01756092693756392,
+        0.019136807817589585
+      ],
+      "harm_direction_counts": {
+        "positive": 20,
+        "negative": 16,
+        "zero": 1
+      },
+      "wilcoxon_raw_p": 0.9874652904648469,
+      "holm_adjusted_p": 1.0
+    },
+    "temporal_dominant_minus_not_dominant": {
+      "definition": "temporal_dominant minus not_temporal_dominant",
+      "eligible_sequences": 36,
+      "median_sequence_mean_utility_difference": 0.0003812500025454535,
+      "utility_bootstrap_95_ci": [
+        -0.0010984129677211942,
+        0.0015700217602744382
+      ],
+      "utility_direction_counts": {
+        "positive": 21,
+        "negative": 15,
+        "zero": 0
+      },
+      "median_sequence_harm_rate_difference": 0.018736670628393924,
+      "harm_rate_bootstrap_95_ci": [
+        0.0011574074074074125,
+        0.025939772023577445
+      ],
+      "harm_direction_counts": {
+        "positive": 24,
+        "negative": 12,
+        "zero": 0
+      },
+      "wilcoxon_raw_p": 0.5189232948468998,
+      "holm_adjusted_p": 1.0
+    }
+  },
+  "hashes": {
+    "analysis_protocol": "63564FC511EEE1A158B28ED15DE7F60048DADDB55F0FF58143B994A470860866",
+    "sequence_effects": "8C45FD3E647E9E6AF8A52B1811CB41096B997B37646AB3A1B49D6B4D01E19F43",
+    "input_dataset": "53E508462D5ADEBED24855771778E1BAFCBC85B02A0703B4F7CEDE3D1F11B620"
+  }
+}

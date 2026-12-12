@@ -1,0 +1,17 @@
+﻿mode: val
+
+model: C:/Users/aminu/traffic-ctta-thesis/experiments/milestone_3A_ctta/development/EXP-014_YOLO11s_D4_SelectiveAdaBN_p25/EXP-014_SelectiveAdaBN_p25_fp32.pt
+data: configs/bdd100k_D4_ClearNight.yaml
+
+imgsz: 640
+batch: 8
+device: 0
+workers: 2
+
+split: val
+plots: true
+save_json: false
+
+project: C:/Users/aminu/traffic-ctta-thesis/experiments/milestone_3A_ctta/development
+name: EXP-015_YOLO11s_D4_SelectiveAdaBN_Eval
+exist_ok: false

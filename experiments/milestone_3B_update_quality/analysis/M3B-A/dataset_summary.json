@@ -1,0 +1,25 @@
+{
+  "status": "M3B_A_DATASET_BUILT",
+  "row_count": 50435,
+  "sequence_count": 58,
+  "discovery_rows": 35057,
+  "validation_rows": 15378,
+  "temporal_active_rows": 50395,
+  "temporal_active_discovery_rows": 35029,
+  "temporal_active_validation_rows": 15366,
+  "frame_gap_counts": {
+    "1": 50435
+  },
+  "artifacts": {
+    "protocol": "C:\\Users\\aminu\\traffic-ctta-thesis\\experiments\\milestone_3B_update_quality\\analysis\\M3B-A\\m3b_a_protocol.json",
+    "split": "C:\\Users\\aminu\\traffic-ctta-thesis\\experiments\\milestone_3B_update_quality\\analysis\\M3B-A\\sequence_split.csv",
+    "dataset": "C:\\Users\\aminu\\traffic-ctta-thesis\\experiments\\milestone_3B_update_quality\\analysis\\M3B-A\\frame_aligned_outcomes.csv"
+  },
+  "provenance": {
+    "exp040_final_metrics_sha256": "D341D0ACCB8D0D2CF82AA450BC39FAF34810C7DE5C148B479786E7218E4D08BF",
+    "exp040_run_metadata_sha256": "C4E27972AB8F3182F3C638DE4F3379CDF610618184E7B87144C30AA4566CE580",
+    "protocol_sha256": "5187F87FA780248C9B11721A611CDBF95EA676E27982B064AB35EA9AFF4A1476",
+    "split_sha256": "32FE324DF942A2E12127BF6836C846FA5036A3660387406845E69E10C32D3B21",
+    "dataset_sha256": "9F30389420A70208CAE7DCC4C7AA550C29206A08B427AEB29CF6BEF4E6E9336B"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "stage": "TRSR11",
+  "scope": "post-hoc diagnostic on exposed populations",
+  "runner_sha256": "3d9ef0d0b51aed168fbfd6abaed3d7b5be182d8b30a6158d1c8055926c6a5cd4",
+  "matching": "same-class stable confidence greedy IoU >= .5",
+  "threshold": 0.25,
+  "roi": "frozen prediction suppression; raw and symmetric counterfactual diagnostic only",
+  "density_bins": [
+    "0-5",
+    "6-10",
+    "11-15",
+    "16+"
+  ],
+  "inference": false,
+  "fitting": false
+}

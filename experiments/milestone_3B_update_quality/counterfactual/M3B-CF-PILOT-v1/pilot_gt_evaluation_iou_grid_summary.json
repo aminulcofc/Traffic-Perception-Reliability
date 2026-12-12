@@ -1,0 +1,35 @@
+{
+  "status": "M3B_CF_PILOT_IOU_GRID_EVALUATED",
+  "sequence": "MVI_20011",
+  "sample_count": 5,
+  "frozen_iou_thresholds": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.8999999999999999,
+    0.95
+  ],
+  "primary_endpoint": "mean frame-level F1 over frozen IoU thresholds 0.50:0.95",
+  "treatment_effect": "UPDATE mF1_50_95(t+1) - SKIP mF1_50_95(t+1)",
+  "positive_effects": 0,
+  "zero_effects": 4,
+  "negative_effects": 1,
+  "mean_effect": -4.1011619958987444e-05,
+  "median_effect": 0.0,
+  "pairs_with_any_threshold_change": 1,
+  "total_changed_thresholds": 9,
+  "sampling_used_gt": false,
+  "evaluation_used_train_gt": true,
+  "held_out_test_access": false,
+  "hashes": {
+    "evaluation_csv": "D7F23DE6430648172859104387ED4E5FD54A88C9FCF55265F08480A7F7B88C5C",
+    "xml": "19B82F03F779023EC9B585DC47F334F6FE817FC9C56D816779A6C65685B1DA08",
+    "pilot_protocol": "6820C70288A953211249A5FD22FF67D902A019A999E333BCE20E88DCD807E35B",
+    "prior_f1_50_evaluation": "2441F991ACF03116F1102518A278F7F10CA0A2578A4A6E00FF047790D3DEB6A0"
+  }
+}

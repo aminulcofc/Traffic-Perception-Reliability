@@ -1,0 +1,41 @@
+{
+  "stage": "M3C-2B",
+  "status": "FROZEN_BEFORE_RUN",
+  "population": [
+    "MVI_20034",
+    "MVI_20065",
+    "MVI_39931",
+    "MVI_40131",
+    "MVI_40152"
+  ],
+  "source_sha256": "d870eb51efb7815fe73f4169924134cce5af12bd5714f605af519c01dd28ba4a",
+  "baseline_summary_sha256": "521db9bcb46090a0596e322a9064965b5075f2ae759a15c46c1829751a4499af",
+  "dependencies": {
+    "src/trackguard_tta/corrective_supervision.py": "0316a38f61875feff676b2f302ba7695afebdd2faa3e5fa4a824c53d48179232",
+    "tests/trackguard_tta/test_corrective_supervision.py": "fdcfd50777c14e2c7fc69ddbbb52de0f5c85f3fba33790a17f2300a91671c6b3",
+    "scripts/m3c/run_m3c2b_corrective_pilot_v1_1.py": "a465fecd1b48bfad1a9867ad94748b4036e02aef8cf939b782cd483919588af6"
+  },
+  "lag": 3,
+  "pseudo_threshold": 0.25,
+  "low_interval": "[.10,.25)",
+  "matching_iou": 0.5,
+  "interpolation_corroboration_iou": 0.5,
+  "strategies": [
+    "uncertainty",
+    "stationary",
+    "linear",
+    "interpolation",
+    "verified"
+  ],
+  "precision": "matched missed objects / all evaluable proposals; redundant labels count as failures",
+  "gates": {
+    "precision": 0.9,
+    "recovery": 0.15,
+    "median_iou": 0.65,
+    "incorrect_or_redundant_rate": 0.1,
+    "matched_precision_gain": 0.05
+  },
+  "curves": "exploratory fixed score thresholds; no selection for confirmatory claims",
+  "protection_at_matched_coverage": "NOT_EVALUATED",
+  "optimizer_steps": 0
+}

@@ -97,19 +97,9 @@ be retained wherever required.
 
 ## External datasets
 
-### BDD100K
-
-- https://bdd-data.berkeley.edu/
-- https://doc.bdd100k.com/license.html
-
-### UA-DETRAC
-
-The original benchmark data and evaluation metadata
-must be obtained through authorized distribution
-channels and used under their applicable terms.
-
-Dataset access and redistribution permissions
-must be respected.
+See [DATASETS.md](DATASETS.md) for citations, access instructions and
+the scope of the BDD100K and UA-DETRAC inputs. The BDD100K code license
+and the terms for downloaded data and labels are distinct.
 
 ## Research evidence
 

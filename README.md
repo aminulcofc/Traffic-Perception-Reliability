@@ -161,7 +161,9 @@ Documentation and release metadata may be maintained separately without modifyin
 
 ## Datasets and checkpoint dependencies
 
-The research uses BDD100K and UA-DETRAC.
+The source detectors use BDD100K. The vehicle-counting study uses UA-DETRAC.
+See [Dataset access, citations and reuse](docs/DATASETS.md) for the source
+papers, required inputs, evaluation population and rights information.
 
 Original datasets must be obtained through their authorized distribution channels and used subject to the applicable terms.
 

@@ -15,23 +15,22 @@ contents may be freely redistributed, modified or relicensed.
 Existing rights and obligations under applicable licenses
 remain unaffected.
 
-## 2. Proposed software licensing approach
+## 2. Software scope and third-party obligations
 
-AGPL-3.0 is under consideration for eligible research
-software, subject to review of:
-
-- Original software ownership and licensing authority.
-- Applicable Ultralytics licensing arrangements.
-- Corresponding-source and derivative-work obligations.
-- Third-party source-code provenance.
-- Compatibility of incorporated software licenses.
-- Required copyright and attribution notices.
-- Dataset-specific restrictions.
-
-AGPL-3.0 reference:
-https://www.gnu.org/licenses/agpl-3.0.html
-
-This proposal is not a completed AGPL-3.0 license assignment.
+- The detector and tracking code uses Ultralytics 8.4.131, reported as
+  AGPL-3.0. The tracking adapter imports its BYTETracker implementation.
+  Review [Ultralytics terms](https://www.ultralytics.com/license) and the
+  [AGPL text](https://www.gnu.org/licenses/agpl-3.0.html) for the relevant
+  distribution, including source, notices and any modifications.
+- The standalone analysis script `statistical_analysis/FRC01_analysis.py`
+  imports Python standard-library modules, NumPy and pandas. Its licensing
+  scope can be assessed separately. No MIT grant is made here. The script's
+  input records and outputs require separate rights assessment.
+- TrackEval's MIT metadata applies to that dependency. It does not assign
+  a license to this repository. Review ownership and upstream obligations
+  before distributing a combined package.
+- See [dataset documentation](DATASETS.md) for benchmark citations and
+  the distinction between original data and derived numerical records.
 
 ## 3. Research artifact preservation
 

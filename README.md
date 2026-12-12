@@ -1,33 +1,191 @@
 # Traffic Perception Reliability
 
-**Private release candidate — not approved for public distribution.**
+Research implementation and reproducibility evidence for:
 
-Research associated with the master's thesis *Deep Learning Framework for Real-Time Traffic Detection and Intelligent Transportation Systems*.
+**Beyond Detection Accuracy: Reliable Real-Time Infrastructure-Based Traffic Perception Under Domain Shift**
 
-This repository investigates domain-shift effects on traffic object detection, multi-object tracking, downstream visible car/bus counts, and computational performance. It preserves both positive and negative results. YOLO11s and YOLOv8s are the frozen comparative detectors; PerClassByteTrack is the tracking reference. A superior new adaptation or calibration algorithm has not been established.
+This research is associated with the master's thesis:
 
-## Reproduce the reported statistical analysis (CPU)
+*Deep Learning Framework for Real-Time Traffic Detection and Intelligent Transportation Systems*
 
-From the repository root, install the statistical dependencies in a separate environment and execute:
+Nanjing University of Aeronautics and Astronautics (NUAA), China.
 
-```powershell
+## Overview
+
+Reliable infrastructure-based traffic perception requires more than accurate object detection. Detection performance, temporal tracking consistency, downstream vehicle-counting accuracy and computational efficiency must be evaluated jointly.
+
+This repository presents a controlled empirical investigation of these relationships under domain shift, using BDD100K and UA-DETRAC, two comparative YOLO detectors, and a common tracking reference.
+
+The repository preserves the experimental implementation, selected protocols, numerical results, diagnostic evidence and statistical analysis supporting the study.
+
+## Research contributions
+
+- Evaluation of traffic detection robustness across environmental domain partitions.
+- Controlled investigation of continual test-time adaptation and its downstream performance implications.
+- Analysis of the transferability of development-fitted vehicle-count calibration.
+- Error decomposition across detection, counting, occupancy and evaluation conventions.
+- Matched comparison of YOLO11s and YOLOv8s with and without temporal tracking.
+- Paired cluster-bootstrap analysis of downstream counting performance.
+- Measurement of latency, throughput and computational trade-offs on resource-constrained hardware.
+
+Both positive and negative findings are retained to support transparent scientific interpretation.
+
+## Research framework
+
+The principal evaluation workflow is:
+
+```mermaid
+flowchart TD
+    A[Traffic video and image data] --> B[Frozen YOLO detector]
+    B --> C[Detection evaluation]
+    B --> D[Direct vehicle counting]
+    B --> E[Per-class ByteTrack]
+    E --> F[Tracking evaluation]
+    E --> G[Tracked vehicle counting]
+    D --> H[Measurement reliability analysis]
+    G --> H
+    C --> I[Integrated performance assessment]
+    F --> I
+    H --> I
+    J[Runtime benchmarking] --> I
+```
+
+The framework evaluates detection, tracking, visible-vehicle counting and runtime as related but distinct operational objectives.
+
+## Selected empirical findings
+
+The following results summarize the integrated evaluation on the official UA-DETRAC Test-40 population.
+
+| Detector | mAP50-95 | HOTA | IDF1 | Direct count MAE | Tracked count MAE | Tracked FPS |
+|---|---:|---:|---:|---:|---:|---:|
+| YOLO11s | 0.2796 | 0.4513 | 0.5617 | 3.7968 | 3.6714 | 50.85 |
+| YOLOv8s | 0.2659 | 0.4493 | 0.5552 | 3.3346 | 3.2117 | 59.71 |
+
+Detection, tracking and counting results cover 40 test sequences and 56,167 evaluated frames per detector.
+
+Runtime values come from a separate three-sequence benchmark on an NVIDIA RTX 3050 Ti Laptop GPU and are not measurements across the entire Test-40 population.
+
+### Main observations
+
+- The detector with higher detection AP did not necessarily achieve lower downstream counting error.
+- Tracking reduced visible-vehicle counting MAE by approximately 3.30% for YOLO11s and 3.69% for YOLOv8s.
+- The development-fitted monotonic calibration did not satisfy its independent Test-40 acceptance criteria.
+- Diagnostic analyses identified substantial differences in occupancy, recall and signed counting bias across development and test populations.
+- Runtime measurements expose practical trade-offs between detection, tracking and downstream measurement quality.
+
+The cross-detector counting ranking is descriptive and is not robustly established across all cluster-bootstrap analyses.
+
+The subsequent tracking and diagnostic comparisons are secondary analyses of an already exposed test population.
+
+## Repository structure
+
+```text
+Traffic-Perception-Reliability/
+|-- configs/
+|-- src/
+|-- scripts/
+|-- experiments/
+|-- statistical_analysis/
+|   |-- FRC01_analysis.py
+|   |-- inputs/
+|   |-- results/
+|-- docs/
+|   |-- REPRODUCTION.md
+|   |-- CHECKPOINTS.md
+|   |-- frozen_source_manifest.csv
+|-- requirements_local.txt
+|-- requirements-statistical.txt
+|-- README.md
+```
+
+The repository contains selected research artifacts rather than a complete copy of the original experimental workspace.
+
+Historical experiment scripts include exploratory implementations, alternative approaches and draft runners retained for research provenance. They should not all be interpreted as recommended production entrypoints.
+
+## Quick start: reproduce the statistical evidence
+
+The standalone numerical-analysis workflow requires no GPU, model weights or original traffic images.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/aminulcofc/Traffic-Perception-Reliability.git
+cd Traffic-Perception-Reliability
+```
+
+Create a dedicated Python environment. Python 3.10 is recommended to match the historical research environment.
+
+Install the dependencies:
+
+```bash
 python -m pip install -r requirements-statistical.txt
+```
+
+For a closer match to the original numerical environment, NumPy 2.2.6 and pandas 2.2.3 were used in the research workspace.
+
+Run the numerical analysis:
+
+```bash
 python statistical_analysis/FRC01_analysis.py statistical_analysis/inputs reproduced_results
 ```
 
-Use a new output directory. The analysis recalculates counting error, paired sequence/prefix-cluster bootstrap comparisons, diagnostic totals, and pooled runtime metrics. AP and MOT metrics are inherited from the saved evaluator outputs rather than recomputed. Expected results are under `statistical_analysis/results/`. See `docs/REPRODUCTION.md` for the scope and missing prerequisites of full replay.
+The output directory must not already exist.
 
-## Organization
+### Generated outputs
 
-- `src/`, `scripts/`, `configs/`: frozen source and historical investigation scripts; some historical scripts are drafts, not production entrypoints.
-- `experiments/`: selected numerical results, protocols and calibration parameters in their original relative layout; not a complete copy of every historical artifact.
-- `statistical_analysis/`: standalone numerical analysis and supporting inputs.
-- `docs/`: reproduction scope, checkpoint hashes, release review and frozen source manifest.
+- `integrated_results.csv`
+- `paired_comparisons.csv`
+- `sequence_effects.csv`
+- `diagnostic_summary.csv`
+- `audit.json`
 
-## Evidence scope
+Reference outputs are preserved in `statistical_analysis/results/`.
 
-The primary development-fitted calibration failed its independent Test-40 gate. Tracking shows modest positive secondary counting improvements. The test population was already exposed for subsequent analyses; identifier-prefix groups are not verified camera identities. The runtime benchmark covers three fixed sequences on one RTX 3050 Ti laptop, excludes capture/display/network/output writes, and does not establish a hard real-time guarantee. Counts represent visible eligible cars and buses, not traffic flow or unique crossing counts.
+This workflow recalculates counting errors, paired cluster-bootstrap comparisons, diagnostic consistency checks and pooled runtime statistics from saved numerical records.
 
-## Availability and release conditions
+Detection AP and multi-object tracking metrics are inherited from the original evaluator outputs; they are not independently recalculated by this workflow.
 
-Raw datasets, model weights, raw prediction/track caches and serialized models are not included in this candidate. Full replay is not yet established. Publication requires review of all source and metadata, redistribution rights, checkpoint access, and documentation. No license is assigned pending author and third-party licensing review. Do not distribute this candidate publicly before those checks.
+See [Reproduction documentation](docs/REPRODUCTION.md) for details.
+
+## Experimental evidence and integrity
+
+The original frozen-source manifest identifies 510 research artifacts by relative path, byte size and SHA-256 fingerprint.
+
+All 510 manifest-listed files were verified against their original fingerprints in the working directory and committed Git snapshot on 13 December 2026.
+
+Verified frozen research commit:
+
+[`daea0dbbf08a6cdc8fef61ea4cff7c378b00e37f`](https://github.com/aminulcofc/Traffic-Perception-Reliability/tree/daea0dbbf08a6cdc8fef61ea4cff7c378b00e37f)
+
+Documentation and release metadata may be maintained separately without modifying the frozen experimental evidence.
+
+## Datasets and checkpoint dependencies
+
+The research uses BDD100K and UA-DETRAC.
+
+Original datasets must be obtained through their authorized distribution channels and used subject to the applicable terms.
+
+Raw datasets, detector weights, full prediction and track caches, and serialized calibration models are not included in this repository.
+
+The original detector checkpoint identifiers and SHA-256 fingerprints are documented in [CHECKPOINTS.md](docs/CHECKPOINTS.md).
+
+Complete detector-level and tracking-level replay requires additional artifacts and environment preparation. Full end-to-end reproduction from this repository alone has not been established.
+
+## Scope and limitations
+
+- Vehicle counts represent frame-level visible eligible cars and buses, not unique vehicle crossings or traffic flow.
+- Sequence-identifier prefix groups are clustering proxies rather than verified physical camera identities.
+- The official test population was exposed before subsequent secondary analyses.
+- The runtime benchmark excludes live video capture, display, network communication and result-writing overhead.
+- Measured throughput does not establish a hard real-time deadline guarantee.
+- A superior new adaptation or calibration algorithm is not claimed.
+
+## Citation and licensing
+
+This repository accompanies an unpublished research manuscript.
+
+Formal citation metadata and repository licensing will be maintained separately. No repository-wide open-source license is currently assigned.
+
+Third-party software and datasets remain subject to their respective licenses and access conditions.
+
+Public availability of this repository should not be interpreted as unrestricted permission to redistribute or relicense its contents.

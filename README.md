@@ -182,6 +182,26 @@ Complete detector-level and tracking-level replay requires additional artifacts 
 - Measured throughput does not establish a hard real-time deadline guarantee.
 - A superior new adaptation or calibration algorithm is not claimed.
 
+## Aggregate data and exploratory UAVDT extension
+
+[Zenodo dataset v1.0.0](https://doi.org/10.5281/zenodo.25147329) covers the
+original ten tables. Its software link identifies the pre-licensing snapshot.
+The UAVDT analysis is separate and is not part of that deposit.
+
+The exploratory comparison covers 20 aerial sequences per detector, with
+16,580 scored frames out of 16,592. Prior test exposure is unknown. Both
+95% paired sequence intervals for the change in mean absolute count error
+with tracking include zero. These within-dataset intervals do not establish
+equivalence or a difference between benchmarks.
+
+To check the extension, extract the companion UAVDT_EXT01_v1.0.0.zip and run
+`python scripts/verify_uavdt.py PATH_TO_EXTRACTED_DATA` with Python 3, NumPy
+and pandas. The script checks aggregate sequence and occupancy errors and
+uses 10,000 paired sequence resamples (seed 42). It does not run detectors.
+The original frozen analysis remains unchanged. The UAVDT benchmark is
+described by [Du et al., ECCV 2018](https://doi.org/10.1007/978-3-030-01249-6_23).
+Obtain source data separately under the provider's applicable terms.
+
 ## Citation and licensing
 
 This repository accompanies an unpublished research manuscript.

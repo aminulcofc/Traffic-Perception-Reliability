@@ -186,7 +186,9 @@ Complete detector-level and tracking-level replay requires additional artifacts 
 
 [Zenodo dataset v1.0.0](https://doi.org/10.5281/zenodo.25147329) covers the
 original ten tables. Its software link identifies the pre-licensing snapshot.
-The UAVDT analysis is separate and is not part of that deposit.
+[UAVDT dataset v1.0.0](https://doi.org/10.5281/zenodo.25164777) contains
+Tables S11–S14 and 120 sequence summaries for paired resampling.
+Both datasets are available under CC BY 4.0.
 
 The exploratory comparison covers 20 aerial sequences per detector, with
 16,580 scored frames out of 16,592. Prior test exposure is unknown. Both

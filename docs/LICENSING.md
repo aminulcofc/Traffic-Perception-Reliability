@@ -1,36 +1,31 @@
-# Repository Licensing Status
+# Software licensing and data rights
 
-## 1. Current status
+## 1. Original software
 
-This repository is publicly accessible and provides
-research implementation and supporting numerical evidence
-for an unpublished scientific manuscript.
+The contributing rights holders license their original project software
+in this repository under the [GNU Affero General Public License, version 3 only](../LICENSE)
+(SPDX identifier AGPL-3.0-only), to the extent they hold the relevant rights.
+This covers original detector and tracking integration, experiment scripts
+and standalone statistical analysis code, including
+`statistical_analysis/FRC01_analysis.py`, unless a file states otherwise.
 
-No new repository-wide license grant is made by this
-document.
+Use, modification and redistribution are permitted under the license.
+There is no warranty to the extent permitted by law. Preserve notices
+and meet applicable source distribution requirements. If users interact
+with a modified version remotely over a network, see section 13 for
+the corresponding source offer.
 
-Public accessibility does not establish that all repository
-contents may be freely redistributed, modified or relicensed.
+## 2. Scope and dependencies
 
-Existing rights and obligations under applicable licenses
-remain unaffected.
+The grant excludes research data, derived numerical records, experimental
+outputs, model weights, manuscripts and third-party materials. It does
+not override existing rights or license terms. See [dataset documentation](DATASETS.md)
+and [third-party notices](THIRD_PARTY_NOTICES.md).
 
-## 2. Software scope and third-party obligations
-
-- The detector and tracking code uses Ultralytics 8.4.131, reported as
-  AGPL-3.0. The tracking adapter imports its BYTETracker implementation.
-  Review [Ultralytics terms](https://www.ultralytics.com/license) and the
-  [AGPL text](https://www.gnu.org/licenses/agpl-3.0.html) for the relevant
-  distribution, including source, notices and any modifications.
-- The standalone analysis script `statistical_analysis/FRC01_analysis.py`
-  imports Python standard-library modules, NumPy and pandas. Its licensing
-  scope can be assessed separately. No MIT grant is made here. The script's
-  input records and outputs require separate rights assessment.
-- TrackEval's MIT metadata applies to that dependency. It does not assign
-  a license to this repository. Review ownership and upstream obligations
-  before distributing a combined package.
-- See [dataset documentation](DATASETS.md) for benchmark citations and
-  the distinction between original data and derived numerical records.
+The detector and tracker use Ultralytics 8.4.131, reported as AGPL-3.0.
+See the [upstream terms](https://www.ultralytics.com/license).
+TrackEval retains its own terms. Distributors must check applicable
+notices and provide corresponding source where required.
 
 ## 3. Research artifact preservation
 
@@ -74,7 +69,7 @@ It does not grant a software or data license.
 
 The planned initial version is v1.0.0.
 
-The formal release date, final license scope and any
+The formal release date and any
 persistent identifier will be recorded when established.
 
 Until the applicable obligations are resolved, this
@@ -97,14 +92,8 @@ environment rather than the original research environment.
 The citation metadata remains unversioned until
 the initial versioned release is established.
 
-## 8. Outstanding release conditions
+## 8. Archival scope
 
-The technical dependency review has identified
-Ultralytics AGPL-3.0 as the principal copyleft concern.
-
-Final licensing authority, applicable corresponding-source
-obligations, third-party provenance and dataset-derived
-record redistribution permissions remain to be resolved.
-
-This metadata publication is not a declaration of
-completed legal licensing clearance.
+The software license does not establish redistribution permission for
+frame-linked benchmark records. Confirm the scope of any archival deposit
+separately, including the rights to included data and third-party materials.

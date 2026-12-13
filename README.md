@@ -190,7 +190,10 @@ Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff).
 
 See [Licensing status](docs/LICENSING.md) and [Third-party notices](docs/THIRD_PARTY_NOTICES.md) for the current release conditions.
 
-No new repository-wide license grant has been made.
+Original project software is free to use under the [GNU AGPL v3](LICENSE)
+(AGPL-3.0-only). See [scope and exclusions](docs/LICENSING.md).
+This software license excludes datasets, numerical records, model weights
+and manuscript materials.
 
 Third-party software and datasets remain subject to their respective licenses and access conditions.
 
